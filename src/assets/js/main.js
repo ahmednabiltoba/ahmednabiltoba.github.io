@@ -140,4 +140,26 @@
       });
     });
   }
+
+  /* ---------- Copy email address ---------- */
+  var copyStatus = document.querySelector('.copy-status');
+  document.querySelectorAll('.copy-btn').forEach(function (btn) {
+    var label = btn.querySelector('span');
+    var original = label ? label.textContent : '';
+    var done = doc.lang === 'ar' ? 'تم النسخ' : 'Copied';
+    btn.addEventListener('click', function () {
+      var value = btn.dataset.copy;
+      var finish = function () {
+        btn.classList.add('is-copied');
+        if (label) label.textContent = done;
+        if (copyStatus) copyStatus.textContent = done + ': ' + value;
+        setTimeout(function () { btn.classList.remove('is-copied'); if (label) label.textContent = original; }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(finish, function () { window.prompt('', value); });
+      } else {
+        window.prompt('', value);
+      }
+    });
+  });
 })();

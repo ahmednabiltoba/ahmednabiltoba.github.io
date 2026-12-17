@@ -31,7 +31,7 @@ const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').
 const exists = (rel) => fs.existsSync(path.join(SRC, rel));
 const cvExists = exists(site.cvFile);
 const photo = site.photoCandidates.find(exists) || null;
-if (!cvExists) warnings.push(`No CV found at src/${site.cvFile}. CV buttons fall back to an email request until you add the PDF.`);
+if (!cvExists) warnings.push(`No CV found at src/${site.cvFile}. CV buttons link to the contact section until you add the PDF.`);
 if (!photo) warnings.push('No photo found (src/assets/img/photo.webp|jpg|png). A monogram is shown instead.');
 
 function pagePath(lang, page) { return LANG_PREFIX[lang] + PAGES[page]; }
@@ -89,6 +89,8 @@ const icon = {
   mail: '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
   linkedin: '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>',
   github: '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>',
+  chat: '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>',
+  copy: '<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>',
   zoom: '<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>',
 };
 
@@ -100,8 +102,8 @@ const CSP = `default-src 'self'; script-src 'self' '${THEME_HASH}'; style-src 's
 // ---------- shared page parts ----------
 function cvLink(ctx, label, cls) {
   if (cvExists) return `<a class="${cls}" href="${ctx.asset(site.cvFile)}" download>${icon.down}<span>${esc(label)}</span></a>`;
-  const subj = encodeURIComponent(ctx.L.ui.requestCvSubject);
-  return `<a class="${cls}" href="mailto:${site.email}?subject=${subj}">${icon.mail}<span>${esc(ctx.L.ui.requestCv)}</span></a>`;
+  // No CV file yet: send people to the contact section (a mailto: link does nothing on machines without a mail app).
+  return `<a class="${cls}" href="${ctx.to(ctx.lang, 'home', '#contact')}">${icon.mail}<span>${esc(ctx.L.ui.requestCv)}</span></a>`;
 }
 
 function head(ctx, meta, { noindex = false, absAssets = false } = {}) {
@@ -484,7 +486,9 @@ function homePage(ctx) {
 </li>`;
   }).join('');
   const filters = `<div class="filters" role="group" aria-label="${esc(L.ui.filterLabel)}">${Object.entries(L.ui.filters).map(([k, v], i) => `<button type="button" class="chip" data-filter="${k}" aria-pressed="${i === 0}">${esc(v)}</button>`).join('')}</div>`;
-  const projects = sec('projects', H.projects.label, H.projects.heading, `<div class="projects-top"><p class="section-intro">${esc(H.projects.intro)}</p>${filters}</div><ul class="project-grid">${cards}</ul><p class="filter-empty" hidden>${esc(L.ui.filterEmpty)}</p>`);
+  const ip = H.projects.inProgress;
+  const inProgress = ip ? `<div class="in-progress"><h3>${esc(ip.heading)}</h3><ul>${ip.items.map((it) => `<li><p class="ip-title"><strong>${esc(it.title)}</strong> <span class="pill pill-muted mono">${esc(it.status)}</span></p><p class="small muted">${fmt(it.text, ctx)}</p></li>`).join('')}</ul></div>` : '';
+  const projects = sec('projects', H.projects.label, H.projects.heading, `<div class="projects-top"><p class="section-intro">${esc(H.projects.intro)}</p>${filters}</div><ul class="project-grid">${cards}</ul><p class="filter-empty" hidden>${esc(L.ui.filterEmpty)}</p>${inProgress}`);
 
   const lvl = (k) => `<span class="lvl lvl-${k}"><span class="lvl-mark" aria-hidden="true"></span>${esc(L.ui.levels[k])}</span>`;
   const ev = H.evidence;
@@ -513,21 +517,23 @@ function homePage(ctx) {
     }
     const verify = c && c.verify ? extLink(c.verify, `${esc(it.verifyLabel || L.ui.verify)} ${icon.ext}`, ctx, 'cred-verify') : '';
     if (!media) media = `<div class="cred-media cred-media-text" aria-hidden="true">${esc(it.issuer).split(' · ').map((x) => `<span class="mono">${x}</span>`).join('')}</div>`;
-    return `<li class="cred-card">${media}<div class="cred-body"><p class="eyebrow mono">${esc(it.type)}</p><h3>${esc(it.title)}</h3><p class="small">${esc(it.issuer)}</p><p class="mono small muted">${esc(it.date)}${it.detail ? ' · ' + esc(it.detail) : ''}</p>${it.note ? `<p class="cred-note small">${esc(it.note)}</p>` : ''}${verify}</div></li>`;
+    return `<li class="cred-card">${media}<div class="cred-body"><p class="eyebrow mono">${esc(it.type)}</p><h4>${esc(it.title)}</h4><p class="small">${esc(it.issuer)}</p><p class="mono small muted">${esc(it.date)}${it.detail ? ' · ' + esc(it.detail) : ''}</p>${it.note ? `<p class="cred-note small">${esc(it.note)}</p>` : ''}${verify}</div></li>`;
   };
-  const allCreds = cr.groups.flatMap((g) => g.items).sort((a, b) => (a.cert ? 0 : 1) - (b.cert ? 0 : 1));
-  const credentials = sec('credentials', cr.label, cr.heading, `<ul class="cred-grid">${allCreds.map(credCard).join('')}</ul><p class="muted small cred-foot">${esc(cr.footnote)}</p>`);
+  const credGroups = cr.groups.map((g) => `<div class="cred-group"><h3 class="cred-group-title">${esc(g.title)} <span class="mono muted">${g.items.length}</span></h3><ul class="cred-grid">${g.items.map(credCard).join('')}</ul></div>`).join('');
+  const credentials = sec('credentials', cr.label, cr.heading, `${credGroups}<p class="muted small cred-foot">${esc(cr.footnote)}</p>`);
 
   const ct = H.contact;
+  const copyBtn = (v) => `<button class="copy-btn" type="button" data-copy="${v}" aria-label="${esc(L.ui.copyLabel.replace('{x}', v))}">${icon.copy}<span>${esc(L.ui.copy)}</span></button>`;
   const contact = `<section id="contact" class="section contact reveal" aria-labelledby="contact-h">
   <div class="container contact-grid">
     <div><p class="eyebrow mono">${esc(ct.label)}</p><h2 id="contact-h">${esc(ct.heading)}</h2><p class="lead">${esc(ct.text)}</p></div>
     <div class="contact-actions">
-      <a class="contact-row primary" href="mailto:${site.email}">${icon.mail}<span class="mono">${site.email}</span>${icon.arrow}</a>
+      <div class="contact-pair"><a class="contact-row primary" href="mailto:${site.email}">${icon.mail}<span class="mono">${site.email}</span>${icon.arrow}</a>${copyBtn(site.email)}</div>
+      <div class="contact-pair"><a class="contact-row" href="mailto:${site.email2}" aria-label="${esc(L.ui.secondaryEmail)}: ${site.email2}">${icon.mail}<span class="mono">${site.email2}</span></a>${copyBtn(site.email2)}</div>
       ${extLink(site.linkedin, `${icon.linkedin}<span>LinkedIn</span>${icon.ext}`, ctx, 'contact-row')}
       ${extLink(site.github, `${icon.github}<span>GitHub</span>${icon.ext}`, ctx, 'contact-row')}
-      ${cvLink(ctx, L.ui.downloadCvPdf, 'contact-row')}
-      ${cvExists ? `<p class="muted small mono">${esc(L.ui.cvUpdated)}</p>` : ''}
+      ${cvExists ? `${cvLink(ctx, L.ui.downloadCvPdf, 'contact-row')}<p class="muted small mono">${esc(L.ui.cvUpdated)}</p>` : `<p class="small muted cv-note">${esc(L.ui.cvOnRequest)}</p>`}
+      <p class="copy-status visually-hidden" role="status" aria-live="polite"></p>
     </div>
   </div>
 </section>`;

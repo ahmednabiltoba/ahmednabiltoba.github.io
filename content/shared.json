@@ -5,6 +5,7 @@
     "basePath": "/",
     "name": "Ahmed Nabil Toba",
     "email": "ahmed.nabil.toba@gmail.com",
+    "email2": "an729062@gmail.com",
     "linkedin": "https://www.linkedin.com/in/ahmed-nabil-502aa7252/",
     "github": "https://github.com/ahmednabiltoba",
     "cvFile": "assets/cv/Ahmed-Nabil-Toba-CV.pdf",
@@ -37,7 +38,7 @@
       "tone": "red",
       "status": "active",
       "repo": "https://github.com/ahmednabiltoba/AutoPenTest-Toolkit",
-      "image": null
+      "image": "assets/img/autopentest/03-nmap-recon"
     },
     {
       "slug": "soc",
@@ -131,6 +132,24 @@
     },
     "weinnovate": {
       "image": "assets/img/certs/we-innovate-offensive-pentest"
+    },
+    "ccep": {
+      "image": "assets/img/certs/rtl-ccep",
+      "verify": "https://courses.redteamleaders.com/exam-completion/41c77b2d91afbf3a"
+    },
+    "hackviser": {
+      "image": "assets/img/certs/hackviser-core",
+      "number": "HV-CORE-8WVACY3V",
+      "verify": "https://hackviser.com/verify?id=HV-CORE-8WVACY3V"
+    },
+    "maharaCyber": {
+      "image": "assets/img/certs/mahara-cybersecurity-beginners"
+    },
+    "maharaRedhat": {
+      "image": "assets/img/certs/mahara-redhat-sysadmin-1"
+    },
+    "itiLetter": {
+      "image": "assets/img/certs/iti-cyber-security-attendance"
     }
   }
 }

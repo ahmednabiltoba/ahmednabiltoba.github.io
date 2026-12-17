@@ -24,6 +24,12 @@ You edit content in JSON files. A small build script (`build.mjs`, Node.js only,
 
 Pages generated: `/`, `/projects/nileforge/`, `/projects/autopentest/`, `/projects/soc-lab/`, the same four under `/ar/`, plus `404.html`, `sitemap.xml`, `robots.txt` and `.nojekyll`.
 
+## Automatic build on GitHub
+
+`.github/workflows/build.yml` runs `node build.mjs` on every push to `main` that touches `content/`, `src/` or `build.mjs`, commits the regenerated `docs/`, and asks GitHub Pages to publish. It checks the JSON files first, so a broken edit stops the build and the live site keeps the previous version. You can edit `content/*.json` directly in the GitHub web editor. A step-by-step guide in Arabic is in `EDITING-AR.md`.
+
+If the Actions tab shows a prompt to enable workflows, enable it once.
+
 ## Build and preview
 
 Requires Node.js 18 or newer.
@@ -33,14 +39,14 @@ node build.mjs                          # writes docs/
 python3 -m http.server 8000 -d docs     # then open http://localhost:8000
 ```
 
-The build prints a warning while the CV or photo is missing. Until the CV is added, the CV buttons send an email request instead of linking to a file that doesn't exist.
+The build prints a warning while the CV or photo is missing. Until the CV is added, the CV buttons link to the contact section (email addresses with copy buttons) instead of a file that doesn't exist.
 
 ## Before launch
 
 1. **CV:** apply the approved edits to your CV, export it as PDF, and save it as `src/assets/cv/Ahmed-Nabil-Toba-CV.pdf`. Rebuild.
 2. **Photo:** add a square, professional photo as `src/assets/img/photo.webp` (or `.jpg`/`.png`, about 800×800). Rebuild. Until then a monogram is shown.
 3. **NileForge repo:** fix the README image paths (the files are named `screenshots01-….png.png` at the repo root), and either upload the `.pkt`, `configs/` and `LICENSE` or remove them from the README. If you rename the repo to remove the trailing period, update `repo` in `content/shared.json`.
-4. **AutoPenTest repo:** push the source code and a sanitised sample report. Add your screenshots to the case study when ready (see "Updating content" below).
+4. **AutoPenTest repo:** push the source code. The case study already shows screenshots taken from the TM471 report.
 
 ## Publish on GitHub Pages
 
