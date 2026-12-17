@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-d0uQnnLDOh0eEhbNgY50CSDma92VFJ/bMyTSk8ECDps='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>أحمد نبيل طوبة — محلل أمن شبكات وSOC (مبتدئ)</title>
+  <meta name="description" content="خريج أمن سيبراني في القاهرة يركّز على أمن الشبكات وSOC. مشاريع معملية موثّقة بالاختبارات والنتائج والقيود.">
+  <link rel="canonical" href="https://ahmednabiltoba.github.io/ar/">
+  <link rel="alternate" hreflang="en" href="https://ahmednabiltoba.github.io/">
+  <link rel="alternate" hreflang="ar" href="https://ahmednabiltoba.github.io/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://ahmednabiltoba.github.io/">
+  <meta name="theme-color" content="#0B1220">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Ahmed Nabil Toba">
+  <meta property="og:title" content="أحمد نبيل طوبة — محلل أمن شبكات وSOC (مبتدئ)">
+  <meta property="og:description" content="خريج أمن سيبراني في القاهرة يركّز على أمن الشبكات وSOC. مشاريع معملية موثّقة بالاختبارات والنتائج والقيود.">
+  <meta property="og:url" content="https://ahmednabiltoba.github.io/ar/">
+  <meta property="og:image" content="https://ahmednabiltoba.github.io/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ar_EG">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script>(function(){var d=document.documentElement,t='dark';try{var s=localStorage.getItem('theme');if(s==='light'||s==='dark')t=s;}catch(e){}d.setAttribute('data-theme',t);d.classList.add('js');})();</script>
+  <script src="../assets/js/main.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahmed Nabil Toba","url":"https://ahmednabiltoba.github.io/ar/","jobTitle":"محلل أمن شبكات وSOC","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Arab Open University"},"sameAs":["https://www.linkedin.com/in/ahmed-nabil-502aa7252/","https://github.com/ahmednabiltoba"]}</script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">الانتقال إلى المحتوى</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../ar/" aria-label="أحمد نبيل طوبة، الصفحة الرئيسية"><span class="mono">ahmed<span class="c-blue">.</span>nabil<span class="c-red">_</span>toba</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="القائمة الرئيسية">
+      <ul><li><a href="#about">نبذة</a></li><li><a href="#projects">المشاريع</a></li><li><a href="#evidence">الأدلة</a></li><li><a href="#experience">الخبرة</a></li><li><a href="#credentials">الشهادات</a></li><li><a href="#contact">تواصل</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn lang-btn" href="../" hreflang="en" lang="en" aria-label="التبديل إلى الإنجليزية">EN</a>
+      <button class="icon-btn theme-btn" type="button" data-label-light="التبديل إلى الوضع الفاتح" data-label-dark="التبديل إلى الوضع الداكن" aria-label="التبديل إلى الوضع الفاتح"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <a class="btn btn-primary btn-sm header-cv" href="mailto:ahmed.nabil.toba@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>اطلب السيرة الذاتية</span></a>
+      <button class="icon-btn menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" data-label-open="فتح القائمة" data-label-close="إغلاق القائمة" aria-label="فتح القائمة"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-h">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="availability mono"><span class="dot" aria-hidden="true"></span>متاح لوظائف أمن الشبكات وSOC L1 واختبار الاختراق للمبتدئين · القاهرة أو عن بُعد</p>
+      <div class="hero-id"><img class="hero-avatar" src="../assets/img/photo.webp" alt="" width="56" height="56"><div><p class="hero-name">أحمد نبيل طوبة</p><p class="hero-role mono">محلل أمن شبكات وSOC (مبتدئ) · القاهرة، مصر</p></div></div>
+      <h1 id="hero-h"><span class="hl-line">تأمين الشبكات.</span> <span class="hl-line">اختبار الدفاعات.</span> <span class="hl-line c-blue-text">وإظهار الأدلة.</span></h1>
+      <p class="lead">خريج أمن سيبراني (بكالوريوس علوم الحاسب، الجامعة العربية المفتوحة، 2026) مع تدريب عملي على اختبار الاختراق. أبني شبكات معملية وأختبرها، وأنشر ما نجح وما لم ينجح.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#projects">استكشف المشاريع</a>
+        <a class="btn btn-outline" href="mailto:ahmed.nabil.toba@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>اطلب السيرة الذاتية</span></a>
+        <a class="btn btn-ghost" href="#contact">تواصل معي <svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <p class="hero-links mono"><a href="https://www.linkedin.com/in/ahmed-nabil-502aa7252/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg><span>LinkedIn</span><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a> <a href="https://github.com/ahmednabiltoba" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span>GitHub</span><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></p>
+    </div>
+    <div class="hero-side">
+      <img class="hero-photo" src="../assets/img/photo.webp" alt="أحمد نبيل طوبة" width="480" height="480" fetchpriority="high">
+      <a class="evidence-card" href="../ar/projects/nileforge/#s10">
+        <span class="ec-head"><span class="eyebrow mono">NileForge · مصفوفة التحقق</span><span class="mono muted">v1.2</span></span>
+        <svg class="bar" viewBox="0 0 200 10" preserveAspectRatio="none" role="img" aria-label="نتائج اختبارات NileForge v1.2: 42 ناجح، 3 فاشل، 1 غير حاسم، 8 لم تُختبر، 2 غير مدعوم، من أصل 56 اختبارًا"><rect class="seg-pass" x="0.75" y="0" width="148.50" height="10" rx="2"/><rect class="seg-fail" x="150.75" y="0" width="9.21" height="10" rx="2"/><rect class="seg-inconclusive" x="161.46" y="0" width="2.07" height="10" rx="2"/><rect class="seg-notTested" x="165.04" y="0" width="27.07" height="10" rx="2"/><rect class="seg-unsupported" x="193.61" y="0" width="5.64" height="10" rx="2"/></svg>
+        <span class="ec-stats mono"><span class="st-text-pass">✓ 42 PASS</span><span class="st-text-fail">✕ 3 FAIL</span><span>? 1 INCONCLUSIVE</span><span class="muted">○ 10 لم تُختبر أو غير مدعومة</span></span>
+        <span class="ec-note small">كل النتائج منشورة، بما فيها حالات الفشل.</span>
+        <span class="ec-link">عرض المصفوفة كاملة <svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section><section class="glance" aria-label="الشهادات باختصار">
+  <div class="container glance-grid"><div class="glance-item"><p class="eyebrow mono">شهادة احترافية</p><p class="glance-title">CLLMSP · Red Team Leaders</p><p class="mono muted small">اجتياز الامتحان · يونيو 2026</p></div><div class="glance-item"><p class="eyebrow mono">مسار تعليمي</p><p class="glance-title">TryHackMe SOC Level 1</p><p class="mono muted small">مكتمل · ديسمبر 2026</p></div><div class="glance-item"><p class="eyebrow mono">شهادة حضور</p><p class="glance-title">سلسلة دورات CEHv13</p><p class="mono muted small">EC-Council Academia · رقم 794650</p></div><div class="glance-item"><p class="eyebrow mono">الدرجة العلمية</p><p class="glance-title">بكالوريوس علوم الحاسب (الأمن السيبراني)</p><p class="mono muted small">الجامعة العربية المفتوحة · 2026</p></div></div>
+</section><section id="about" class="section reveal section-split" aria-labelledby="about-h">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow mono">01 · نبذة</p><h2 id="about-h">من مكتب الدعم إلى معمل الأمن.</h2></div>
+    <div class="about-body"><p>تخرّجت في الجامعة العربية المفتوحة عام 2026 بدرجة البكالوريوس في علوم الحاسب، تخصص الأمن السيبراني. بدأت عملي التقني في الدعم الفني: برنامج الدعم الفني لتقنية المعلومات في NTI، ثم دور قصير في Arslan Tech في تركيب معدات الشبكات وصيانتها لعملاء من الشركات الصغيرة. أراني ذلك كيف تُبنى الشبكات فعليًا، وكيف تتعطّل، وكيف يبدو الإصلاح في الموقع.</p><p>أركّز الآن على أمن الشبكات وعمليات الأمن (SOC). أكبر مشاريعي، <a href="../ar/projects/nileforge/">NileForge</a>، شبكة مؤسسية من أربعة مواقع صمّمتها على Cisco Packet Tracer ثم دقّقتها مقارنةً بتصميمها: 56 اختبارًا، ومراجعة إعدادات بـ 14 ملاحظة، وسجلّ مكتوب بكل ما لم أستطع إثباته.</p><p>اختبار الاختراق هو مهارتي الثانية. أكملت معسكر WE INNOVATE لاختبار الاختراق الهجومي، وحضرت سلسلة دورات CEHv13 من EC-Council. وفي مشروع تخرّجي بنيت <a href="../ar/projects/autopentest/">أداة Python</a> تؤتمت مرحلتَي الاستطلاع وإعداد التقارير في اختبار مبني على منهجية PTES.</p><p>أتعلّم في المعمل وأوثّق كل شيء. وسأنشر <a href="../ar/projects/soc-lab/">معمل SOC</a> الذي أبنيه الآن بالطريقة نفسها: ما اختبرته، وما وجدته، وما زال مفتوحًا.</p><p class="detail-line mono">العربية (اللغة الأم)<span aria-hidden="true"> · </span>الإنجليزية (مستوى محادثة)<span aria-hidden="true"> · </span>القاهرة، مصر</p></div>
+  </div>
+</section><section class="section section-tight reveal" aria-label="نبذة">
+  <div class="container focus-grid"><article class="focus-card tone-blue"><p class="eyebrow mono">أساسي · الفريق الأزرق</p><h3>أمن الشبكات</h3><p>تقسيم الشبكة بـ VLANs، وACLs الموسّعة، وتصميم NAT وDMZ على Cisco ASA، وتقوية الطبقة الثانية، مع التحقق من كل ضابط باختبارات حركة مرور لا بالإعدادات وحدها.</p><p class="focus-ev mono"><span class="muted">الدليل →</span> <a href="../ar/projects/nileforge/">NileForge</a> · مسار الأمن السيبراني في ITI · Cisco Networking Academy</p></article><article class="focus-card tone-blue"><p class="eyebrow mono">أساسي · الفريق الأزرق</p><h3>عمليات الأمن</h3><p>تحليل السجلات، وفرز التنبيهات، وأساسيات الاستجابة للحوادث، بالتمرّن في معامل موجّهة على Splunk وELK Stack (Kibana) وWazuh. معملي الخاص للتحقيق قيد التطوير.</p><p class="focus-ev mono"><span class="muted">الدليل →</span> TryHackMe SOC Level 1 · <a href="../ar/projects/soc-lab/">معمل SOC (قيد التطوير)</a></p></article><article class="focus-card tone-red"><p class="eyebrow mono">مكمّل · الفريق الأحمر</p><h3>اختبار الاختراق</h3><p>الاستطلاع والتعداد والاستغلال المنضبط في معامل معزولة، وفق PTES وNIST SP 800-115.</p><p class="focus-ev mono"><span class="muted">الدليل →</span> <a href="../ar/projects/autopentest/">AutoPenTest</a> · معسكر WE INNOVATE · سلسلة دورات CEHv13</p></article></div>
+</section><section id="projects" class="section reveal" aria-labelledby="projects-h">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow mono">02 · مشاريع مختارة</p><h2 id="projects-h">أعمال يمكنك فحصها.</h2></div>
+    <div class="projects-top"><p class="section-intro">كل دراسة حالة تعرض التصميم، وطريقة الاختبار، والنتائج الفعلية، وما زال مفتوحًا.</p><div class="filters" role="group" aria-label="تصفية المشاريع"><button type="button" class="chip" data-filter="all" aria-pressed="true">الكل</button><button type="button" class="chip" data-filter="network" aria-pressed="false">أمن الشبكات</button><button type="button" class="chip" data-filter="pentest" aria-pressed="false">اختبار الاختراق</button><button type="button" class="chip" data-filter="soc" aria-pressed="false">SOC</button></div></div><ul class="project-grid"><li class="project-card tone-blue" data-category="network">
+  <div class="pc-media"><img class="" src="../assets/img/nileforge/01-topology-hq-sm.webp" srcset="../assets/img/nileforge/01-topology-hq-sm.webp 640w, ../assets/img/nileforge/01-topology-hq.webp 1600w" sizes="(min-width: 1000px) 33vw, (min-width: 700px) 50vw, 100vw" alt="مخطط Packet Tracer لشبكة المقر الرئيسي في NileForge" width="1600" height="830" loading="lazy" decoding="async"></div>
+  <div class="pc-body">
+    <p class="pc-meta mono">أمن الشبكات · Cisco Packet Tracer · 2026</p>
+    <h3><a class="pc-title" href="../ar/projects/nileforge/">NileForge Secure Enterprise Network</a></h3>
+    <p>مقر رئيسي وثلاثة فروع: نواة احتياطية بـ HSRP/OSPF، و10 شبكات VLAN مع تقسيم بـ ACLs، وجدار Cisco ASA مع DMZ، وأنفاق GRE بين الفروع، وتقوية المحوّلات.</p>
+    <p class="pc-facts mono">56 اختبارًا · 42 PASS · 3 FAIL<br>14 ملاحظة تدقيق · أنفاق GRE غير مشفّرة (مُعلَن)</p>
+    <p class="pc-links"><a href="../ar/projects/nileforge/">قراءة دراسة الحالة <svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="muted-link" href="https://github.com/ahmednabiltoba/Nileforge-enterprise-network." target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></p>
+  </div>
+</li><li class="project-card tone-red" data-category="pentest">
+  <div class="pc-media pc-media-empty"><pre class="pc-term mono" aria-hidden="true">$ python3 pentest_toolkit.py &lt;target_ip&gt;
+[*] Running Nmap reconnaissance…
+[+] HTTP service detected
+[*] Running Gobuster / Nikto…
+[+] Report written to reports/</pre></div>
+  <div class="pc-body">
+    <p class="pc-meta mono">اختبار الاختراق · مشروع تخرّج · 2026</p>
+    <h3><a class="pc-title" href="../ar/projects/autopentest/">AutoPenTest Toolkit</a></h3>
+    <p>أداة Python تشغّل Nmap وGobuster وNikto على هدف DVWA داخل معمل VMware معزول، وتسجّل أدلة الاستغلال المنضبط، وتُنشئ تقرير HTML/PDF.</p>
+    <p class="pc-facts mono">4 مراحل · أمر واحد · PTES وNIST SP 800-115<br>بدون أي إجراء مدمّر · تطوير مستمر</p>
+    <p class="pc-links"><a href="../ar/projects/autopentest/">قراءة دراسة الحالة <svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="muted-link" href="https://github.com/ahmednabiltoba/AutoPenTest-Toolkit" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></p>
+  </div>
+</li><li class="project-card tone-blue is-dev" data-category="soc">
+  <div class="pc-media pc-media-empty"><span class="pill st-inDevelopment"><span aria-hidden="true">◐</span> قيد التطوير</span></div>
+  <div class="pc-body">
+    <p class="pc-meta mono">SOC · قيد التطوير</p>
+    <h3><a class="pc-title" href="../ar/projects/soc-lab/">معمل SOC للكشف والتحقيق</a></h3>
+    <p>معمل للتحقيق في أحداث أمان Windows وفرز التنبيهات. تعرض هذه الصفحة النطاق المخطط فقط، ولا تدّعي أي نتائج قبل توثيق المعمل.</p>
+
+    <p class="pc-links"><a href="../ar/projects/soc-lab/">عرض النطاق المخطط <svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</li></ul><p class="filter-empty" hidden>لا توجد مشاريع في هذا التصنيف بعد.</p>
+  </div>
+</section><section id="evidence" class="section reveal" aria-labelledby="evidence-h">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow mono">03 · المهارات ← الأدلة</p><h2 id="evidence-h">كل مهارة تشير إلى مكان استخدامها.</h2></div>
+    <p class="section-intro">لا نسب مئوية. كل مهارة مُصنّفة بطريقة استخدامي لها ومكان التحقق منها.</p>
+  <div class="legend"><p class="legend-title">مستويات الدليل</p><dl class="legend-items"><div><dt><span class="lvl lvl-built"><span class="lvl-mark" aria-hidden="true"></span>مُنفَّذ ومُختبَر</span></dt><dd>استُخدم في مشروع منشور</dd></div><div><dt><span class="lvl lvl-labs"><span class="lvl-mark" aria-hidden="true"></span>معامل تدريبية</span></dt><dd>تمارين موجّهة ضمن دورة أو برنامج</dd></div><div><dt><span class="lvl lvl-learning"><span class="lvl-mark" aria-hidden="true"></span>أتعلّمها حاليًا</span></dt><dd>لا أدّعي إتقانها بعد</dd></div></dl></div>
+  <div class="table-wrap"><table class="data-table evidence-table"><caption class="visually-hidden">المهارات وما يدعمها من أدلة</caption>
+  <thead><tr><th scope="col">المجال</th><th scope="col">المهارات</th><th scope="col">المستوى</th><th scope="col">الدليل</th></tr></thead>
+  <tbody><tr><th scope="row" data-label="المجال">التوجيه والتحويل</th><td data-label="المهارات">VLANs, 802.1Q, OSPF, HSRP, LACP, Rapid-PVST</td><td data-label="المستوى"><span class="lvl lvl-built"><span class="lvl-mark" aria-hidden="true"></span>مُنفَّذ ومُختبَر</span></td><td data-label="الدليل"><a href="../ar/projects/nileforge/">NileForge</a></td></tr><tr><th scope="row" data-label="المجال">المحيط والتقسيم</th><td data-label="المهارات">Cisco ASA PAT / Static NAT, DMZ, Extended ACLs</td><td data-label="المستوى"><span class="lvl lvl-built"><span class="lvl-mark" aria-hidden="true"></span>مُنفَّذ ومُختبَر</span></td><td data-label="الدليل"><a href="../ar/projects/nileforge/">NileForge</a> (Static NAT مُهيّأ دون تحقق)</td></tr><tr><th scope="row" data-label="المجال">التقوية والتدقيق</th><td data-label="المهارات">SSH v2, Port Security, BPDU Guard, Root Guard, NTP, Syslog</td><td data-label="المستوى"><span class="lvl lvl-built"><span class="lvl-mark" aria-hidden="true"></span>مُنفَّذ ومُختبَر</span></td><td data-label="الدليل"><a href="../ar/projects/nileforge/#s11">تدقيق NileForge</a> (بعض الضوابط لم يُختبر سلوكها)</td></tr><tr><th scope="row" data-label="المجال">الاستطلاع والأتمتة</th><td data-label="المهارات">Python, Nmap, Gobuster, Nikto, JSON, HTML/PDF</td><td data-label="المستوى"><span class="lvl lvl-built"><span class="lvl-mark" aria-hidden="true"></span>مُنفَّذ ومُختبَر</span></td><td data-label="الدليل"><a href="../ar/projects/autopentest/">AutoPenTest</a></td></tr><tr><th scope="row" data-label="المجال">اختبار تطبيقات الويب</th><td data-label="المهارات">SQL Injection, Reflected XSS, Command Injection (DVWA)</td><td data-label="المستوى"><span class="lvl lvl-labs_project"><span class="lvl-mark" aria-hidden="true"></span>معامل تدريبية + مشروع</span></td><td data-label="الدليل"><a href="../ar/projects/autopentest/#s9">AutoPenTest</a> (عروض يدوية) · WE INNOVATE</td></tr><tr><th scope="row" data-label="المجال">الاستغلال وحركة المرور</th><td data-label="المهارات">Burp Suite, Metasploit, Metasploitable2, Wireshark, OWASP Top 10</td><td data-label="المستوى"><span class="lvl lvl-labs"><span class="lvl-mark" aria-hidden="true"></span>معامل تدريبية</span></td><td data-label="الدليل">WE INNOVATE · سلسلة دورات CEHv13</td></tr><tr><th scope="row" data-label="المجال">أدوات SOC</th><td data-label="المهارات">Splunk, ELK Stack (Kibana), Wazuh, MITRE ATT&amp;CK, Cyber Kill Chain</td><td data-label="المستوى"><span class="lvl lvl-labs"><span class="lvl-mark" aria-hidden="true"></span>معامل تدريبية</span></td><td data-label="الدليل">TryHackMe SOC Level 1</td></tr><tr><th scope="row" data-label="المجال">الأنظمة</th><td data-label="المهارات">Windows Server, Active Directory, Group Policy, Linux, VMware</td><td data-label="المستوى"><span class="lvl lvl-labs_project"><span class="lvl-mark" aria-hidden="true"></span>معامل تدريبية + مشروع</span></td><td data-label="الدليل">NTI · <a href="../ar/projects/autopentest/#s4">معمل AutoPenTest</a></td></tr><tr><th scope="row" data-label="المجال">أمن نماذج اللغة</th><td data-label="المهارات">Prompt Injection, OWASP Top 10 for LLM Applications</td><td data-label="المستوى"><span class="lvl lvl-cert"><span class="lvl-mark" aria-hidden="true"></span>امتحان شهادة</span></td><td data-label="الدليل">CLLMSP</td></tr><tr><th scope="row" data-label="المجال">التحقيق</th><td data-label="المهارات">Windows Security Event Logs, Alert Triage</td><td data-label="المستوى"><span class="lvl lvl-learning"><span class="lvl-mark" aria-hidden="true"></span>أتعلّمها حاليًا</span></td><td data-label="الدليل"><a href="../ar/projects/soc-lab/">معمل SOC (قيد التطوير)</a></td></tr></tbody></table></div>
+  </div>
+</section><section id="experience" class="section reveal section-split" aria-labelledby="experience-h">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow mono">04 · الخبرة والتدريب</p><h2 id="experience-h">الوظائف والتدريب، كلٌّ بتصنيفه الواضح.</h2></div>
+    <p class="section-intro">كل بند مُصنّف: عمل، أو تدريب، أو أكاديمي، حتى لا يُقرأ التدريب على أنه وظيفة.</p>
+  <ol class="timeline"><li class="tl-item type-employment">
+    <p class="tl-meta mono"><span class="badge badge-employment">عمل</span><span>أكتوبر 2026 – نوفمبر 2026</span></p>
+    <h3>IT Technical Support &amp; Infrastructure Engineer <span class="tl-org">· Arslan Tech، الفيوم</span></h3>
+
+    <ul class="list"><li>تركيب ودعم الموجّهات والمحوّلات ونقاط الوصول اللاسلكية وكاميرات المراقبة لعملاء من الشركات الصغيرة، مع تطبيق إعدادات أمان أساسية عند التهيئة.</li><li>حل مشكلات الاتصال والمستخدمين في الموقع، وتوثيق المشكلات المتكررة وحلولها.</li></ul>
+  </li><li class="tl-item type-training">
+    <p class="tl-meta mono"><span class="badge badge-training">تدريب</span><span>27 يوليو – 20 أغسطس 2026 · 120 ساعة</span></p>
+    <h3>الأمن السيبراني <span class="tl-org">· معهد تكنولوجيا المعلومات (ITI)</span></h3>
+
+    <ul class="list"><li>أساسيات الشبكات والتوجيه والتحويل (48 ساعة)، مقدمة في الأمن السيبراني (18 ساعة)، الاختراق الأخلاقي (24 ساعة)، Huawei HCCDA – Tech Essentials على Huawei Cloud (30 ساعة).</li></ul>
+  </li><li class="tl-item type-academic">
+    <p class="tl-meta mono"><span class="badge badge-academic">أكاديمي</span><span>تخرّج 2026</span></p>
+    <h3>بكالوريوس علوم الحاسب، تخصص الأمن السيبراني <span class="tl-org">· الجامعة العربية المفتوحة، مصر</span></h3>
+
+    <ul class="list"><li>مقررات ذات صلة: Applied Network Security، Ethical Hacking، Information Security، Web Technologies، Python Programming، Cisco Networking (CCNA).</li><li>مشروع التخرج: <a href="../ar/projects/autopentest/">AutoPenTest Toolkit</a> (TM471).</li></ul>
+  </li><li class="tl-item type-training">
+    <p class="tl-meta mono"><span class="badge badge-training">تدريب</span><span>ديسمبر 2025 – فبراير 2026 · 90 ساعة تقنية + 30 ساعة مهارات شخصية</span></p>
+    <h3>الدعم الفني لتقنية المعلومات <span class="tl-org">· المعهد القومي للاتصالات (NTI)، برنامج شباب مصر الرقمية</span></h3>
+
+    <ul class="list"><li>معامل Windows Server: مستخدمو ومجموعات Active Directory وصلاحياتها وGroup Policy الأساسية.</li><li>حل مشكلات الشبكات وأنظمة التشغيل والعتاد؛ وTCP/IP والتقسيم الفرعي والتوجيه والتحويل.</li></ul>
+  </li><li class="tl-item type-training">
+    <p class="tl-meta mono"><span class="badge badge-training">تدريب</span><span>يوليو – أغسطس 2025</span></p>
+    <h3>Offensive: Penetration Testing <span class="tl-org">· معسكر WE INNOVATE Boot Camp One</span></h3>
+    <p class="muted small">بتنظيم WE وEG-CERT، ورعاية NTRA، واستضافة ITI، وتقديم zeroSploit.</p>
+    <ul class="list"><li>استطلاع الشبكات ورسم سطح الهجوم بـ Nmap وNetdiscover وWireshark.</li><li>اختبار تطبيقات الويب ضد SQL Injection وXSS وتجاوز المصادقة بـ Burp Suite وبطرق يدوية.</li><li>استغلال Metasploitable2 بـ Metasploit، وكتابة تقارير وفق PTES بملاحظات مصنّفة حسب الخطورة. جميعها في بيئات معملية معزولة.</li></ul>
+  </li><li class="tl-item type-employment">
+    <p class="tl-meta mono"><span class="badge badge-employment">عمل</span><span>2020 – 2022</span></p>
+    <h3>مندوب مبيعات <span class="tl-org">· الصفوة، الفيوم</span></h3>
+
+    <ul class="list"><li>التواصل مع العملاء ودعمهم في دور مبيعات قائم على الأهداف.</li></ul>
+  </li><li class="tl-item type-activity">
+    <p class="tl-meta mono"><span class="badge badge-activity">نشاط</span><span>أكتوبر 2025 – 2026</span></p>
+    <h3>عضو الفريق التقني <span class="tl-org">· نادي الأمن السيبراني، الجامعة العربية المفتوحة</span></h3>
+
+    <ul class="list"><li>المساعدة في ورش عملية عن الاختراق الأخلاقي والدفاع عن الشبكات.</li></ul>
+  </li><li class="tl-item type-activity">
+    <p class="tl-meta mono"><span class="badge badge-activity">نشاط</span><span>فبراير 2025 – سبتمبر 2026</span></p>
+    <h3>عضو الفريق التقني <span class="tl-org">· نادي Huawei ICT، الجامعة العربية المفتوحة</span></h3>
+
+    <ul class="list"><li>دعم جلسات تدريبية في الشبكات والحوسبة السحابية.</li></ul>
+  </li></ol>
+  </div>
+</section><section id="credentials" class="section reveal" aria-labelledby="credentials-h">
+  <div class="container">
+    <div class="section-head"><p class="eyebrow mono">05 · الشهادات</p><h2 id="credentials-h">شهادات ودورات ومسارات تعليمية.</h2></div>
+    <ul class="cred-grid"><li class="cred-card"><a class="cred-media lb-link" href="../assets/img/certs/cllmsp.webp" data-caption="Certified LLM Security Professional (CLLMSP)"><img class="" src="../assets/img/certs/cllmsp-sm.webp" srcset="../assets/img/certs/cllmsp-sm.webp 640w, ../assets/img/certs/cllmsp.webp 1351w" sizes="(min-width: 900px) 25vw, 100vw" alt="شهادة CLLMSP الصادرة لأحمد نبيل طوبة من Red Team Leaders في 27 يونيو 2026" width="1351" height="1044" loading="lazy" decoding="async"></a><div class="cred-body"><p class="eyebrow mono">شهادة احترافية</p><h3>Certified LLM Security Professional (CLLMSP)</h3><p class="small">Red Team Leaders</p><p class="mono small muted">صدرت في 27 يونيو 2026 · استيفاء جميع المتطلبات واجتياز الامتحان.</p><a class="cred-verify" href="https://courses.redteamleaders.com/exam-completion/d15ca61c6166cdf0" target="_blank" rel="noopener noreferrer">التحقق من الشهادة <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></div></li><li class="cred-card"><a class="cred-media lb-link" href="../assets/img/certs/cehv13-attendance.webp" data-caption="Certificate of Attendance — CEHv13 Course Series (EC-Council Academia)"><img class="" src="../assets/img/certs/cehv13-attendance-sm.webp" srcset="../assets/img/certs/cehv13-attendance-sm.webp 640w, ../assets/img/certs/cehv13-attendance.webp 765w" sizes="(min-width: 900px) 25vw, 100vw" alt="شهادة حضور من EC-Council Academia لسلسلة دورات CEHv13، رقم الشهادة 794650" width="765" height="997" loading="lazy" decoding="async"></a><div class="cred-body"><p class="eyebrow mono">شهادة حضور</p><h3>Certificate of Attendance — CEHv13 Course Series (EC-Council Academia)</h3><p class="small">EC-Council Academia، عبر الجامعة العربية المفتوحة – الكويت</p><p class="mono small muted">15 يونيو 2026 · رقم الشهادة 794650 · المجلدات 1–4</p><p class="cred-note small">شهادة حضور دورة، وليست شهادة CEH الاحترافية. لم أتقدّم لامتحان CEH بعد.</p><a class="cred-verify" href="https://aspen.eccouncil.org/VerifyEval" target="_blank" rel="noopener noreferrer">التحقق عبر EC-Council <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></div></li><li class="cred-card"><a class="cred-media lb-link" href="../assets/img/certs/thm-soc-level-1.webp" data-caption="SOC Level 1"><img class="" src="../assets/img/certs/thm-soc-level-1-sm.webp" srcset="../assets/img/certs/thm-soc-level-1-sm.webp 640w, ../assets/img/certs/thm-soc-level-1.webp 1400w" sizes="(min-width: 900px) 25vw, 100vw" alt="شهادة إتمام مسار SOC Level 1 من TryHackMe، 13 ديسمبر 2026" width="1400" height="844" loading="lazy" decoding="async"></a><div class="cred-body"><p class="eyebrow mono">مسار تعليمي (تعلّم ذاتي)</p><h3>SOC Level 1</h3><p class="small">TryHackMe</p><p class="mono small muted">مكتمل في 13 ديسمبر 2026 · 65 ساعة و29 دقيقة</p><a class="cred-verify" href="https://tryhackme.com/certificate/THM-CXJYWWGYAB" target="_blank" rel="noopener noreferrer">التحقق من الشهادة <svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></div></li><li class="cred-card"><a class="cred-media lb-link" href="../assets/img/certs/we-innovate-offensive-pentest.webp" data-caption="Offensive: Penetration Testing"><img class="" src="../assets/img/certs/we-innovate-offensive-pentest-sm.webp" srcset="../assets/img/certs/we-innovate-offensive-pentest-sm.webp 640w, ../assets/img/certs/we-innovate-offensive-pentest.webp 1400w" sizes="(min-width: 900px) 25vw, 100vw" alt="شهادة إتمام من معسكر WE INNOVATE في اختبار الاختراق الهجومي، يوليو إلى أغسطس 2025" width="1400" height="986" loading="lazy" decoding="async"></a><div class="cred-body"><p class="eyebrow mono">برنامج تدريبي</p><h3>Offensive: Penetration Testing</h3><p class="small">WE INNOVATE Boot Camp One</p><p class="mono small muted">يوليو – أغسطس 2025 · شهادة إتمام</p></div></li><li class="cred-card"><div class="cred-media cred-media-text" aria-hidden="true"><span class="mono">وحدات CCNA</span><span class="mono">Networking Basics</span><span class="mono">Python Essentials 1 &amp; 2</span></div><div class="cred-body"><p class="eyebrow mono">دورات</p><h3>Cisco Networking Academy</h3><p class="small">وحدات CCNA · Networking Basics · Python Essentials 1 &amp; 2</p><p class="mono small muted">2025 – 2026</p></div></li></ul><p class="muted small cred-foot">أكملت أيضًا: الأمن السيبراني في ITI (120 ساعة) والدعم الفني لتقنية المعلومات في NTI، وهما مذكوران في قسم الخبرة والتدريب. أكاديميًا: بكالوريوس علوم الحاسب (الأمن السيبراني)، الجامعة العربية المفتوحة، 2026.</p>
+  </div>
+</section><section id="contact" class="section contact reveal" aria-labelledby="contact-h">
+  <div class="container contact-grid">
+    <div><p class="eyebrow mono">06 · تواصل</p><h2 id="contact-h">هل توظّف لدور في أمن الشبكات أو SOC أو اختبار الاختراق للمبتدئين؟</h2><p class="lead">البريد الإلكتروني هو أسرع طريقة للتواصل معي. أقيم في القاهرة (UTC+2)، وأرحّب بالعمل من المقر أو عن بُعد، وأردّ بالعربية أو الإنجليزية.</p></div>
+    <div class="contact-actions">
+      <a class="contact-row primary" href="mailto:ahmed.nabil.toba@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="mono">ahmed.nabil.toba@gmail.com</span><svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="contact-row" href="https://www.linkedin.com/in/ahmed-nabil-502aa7252/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg><span>LinkedIn</span><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a>
+      <a class="contact-row" href="https://github.com/ahmednabiltoba" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg><span>GitHub</span><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg><span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a>
+      <a class="contact-row" href="mailto:ahmed.nabil.toba@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%D9%83"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>اطلب السيرة الذاتية</span></a>
+
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="mono">© 2026 أحمد نبيل طوبة · القاهرة، مصر · آخر تحديث: ديسمبر 2026</p>
+      <p class="muted">جميع الاختبارات المذكورة في هذا الموقع أُجريت في بيئات معملية معزولة أنشأتها أو كان مصرّحًا لي باستخدامها.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/ahmed-nabil-502aa7252/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></li>
+      <li><a href="https://github.com/ahmednabiltoba" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (يفتح في نافذة جديدة)</span></a></li>
+      <li><a href="mailto:ahmed.nabil.toba@gmail.com">البريد الإلكتروني</a></li>
+    </ul>
+  </div>
+  <a class="to-top" href="#top" aria-label="العودة إلى الأعلى"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</footer>
+<dialog class="lightbox" aria-label="عرض الشهادة">
+  <div class="lightbox-bar"><p class="lightbox-caption"></p><button class="icon-btn lightbox-close" type="button" aria-label="إغلاق"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="lightbox-body"></div>
+</dialog>
+</body>
+</html>
