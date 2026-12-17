@@ -1,0 +1,136 @@
+{
+  "_readme": "Language-neutral facts used by both English and Arabic pages. Edit links, numbers and image paths here; edit wording in en.json / ar.json.",
+  "site": {
+    "url": "https://ahmednabiltoba.github.io",
+    "basePath": "/",
+    "name": "Ahmed Nabil Toba",
+    "email": "ahmed.nabil.toba@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ahmed-nabil-502aa7252/",
+    "github": "https://github.com/ahmednabiltoba",
+    "cvFile": "assets/cv/Ahmed-Nabil-Toba-CV.pdf",
+    "photoCandidates": [
+      "assets/img/photo.webp",
+      "assets/img/photo.jpg",
+      "assets/img/photo.png"
+    ],
+    "ogImage": "assets/img/og-card.png",
+    "themeColor": "#0B1220"
+  },
+  "pages": [
+    "home",
+    "nileforge",
+    "autopentest",
+    "soc"
+  ],
+  "projects": [
+    {
+      "slug": "nileforge",
+      "category": "network",
+      "tone": "blue",
+      "status": "documented",
+      "repo": "https://github.com/ahmednabiltoba/Nileforge-enterprise-network.",
+      "image": "assets/img/nileforge/01-topology-hq"
+    },
+    {
+      "slug": "autopentest",
+      "category": "pentest",
+      "tone": "red",
+      "status": "active",
+      "repo": "https://github.com/ahmednabiltoba/AutoPenTest-Toolkit",
+      "image": null
+    },
+    {
+      "slug": "soc",
+      "category": "soc",
+      "tone": "blue",
+      "status": "in-development",
+      "repo": null,
+      "image": null
+    }
+  ],
+  "nileforgeMatrix": {
+    "version": "v1.2",
+    "totals": {
+      "tests": 56,
+      "pass": 42,
+      "fail": 3,
+      "inconclusive": 1,
+      "notTested": 8,
+      "unsupported": 2
+    },
+    "rows": [
+      {
+        "key": "A",
+        "tests": 11,
+        "pass": 8,
+        "fail": 1,
+        "inconclusive": 1,
+        "notTested": 1,
+        "unsupported": 0
+      },
+      {
+        "key": "B",
+        "tests": 14,
+        "pass": 13,
+        "fail": 0,
+        "inconclusive": 0,
+        "notTested": 1,
+        "unsupported": 0
+      },
+      {
+        "key": "C",
+        "tests": 7,
+        "pass": 4,
+        "fail": 0,
+        "inconclusive": 0,
+        "notTested": 3,
+        "unsupported": 0
+      },
+      {
+        "key": "D",
+        "tests": 9,
+        "pass": 7,
+        "fail": 1,
+        "inconclusive": 0,
+        "notTested": 1,
+        "unsupported": 0
+      },
+      {
+        "key": "E",
+        "tests": 5,
+        "pass": 2,
+        "fail": 0,
+        "inconclusive": 0,
+        "notTested": 1,
+        "unsupported": 2
+      },
+      {
+        "key": "H",
+        "tests": 10,
+        "pass": 8,
+        "fail": 1,
+        "inconclusive": 0,
+        "notTested": 1,
+        "unsupported": 0
+      }
+    ]
+  },
+  "certs": {
+    "cllmsp": {
+      "image": "assets/img/certs/cllmsp",
+      "verify": "https://courses.redteamleaders.com/exam-completion/d15ca61c6166cdf0"
+    },
+    "ceh": {
+      "image": "assets/img/certs/cehv13-attendance",
+      "number": "794650",
+      "verify": "https://aspen.eccouncil.org/VerifyEval"
+    },
+    "thm": {
+      "image": "assets/img/certs/thm-soc-level-1",
+      "verify": "https://tryhackme.com/certificate/THM-CXJYWWGYAB"
+    },
+    "weinnovate": {
+      "image": "assets/img/certs/we-innovate-offensive-pentest"
+    }
+  }
+}

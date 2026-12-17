@@ -1,0 +1,1351 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "locale": "en_US",
+  "langName": "English",
+  "ui": {
+    "skip": "Skip to content",
+    "brandLabel": "Ahmed Nabil Toba, home",
+    "nav": {
+      "about": "About",
+      "projects": "Projects",
+      "evidence": "Evidence",
+      "experience": "Experience",
+      "credentials": "Credentials",
+      "contact": "Contact"
+    },
+    "navLabel": "Main",
+    "downloadCv": "Download CV",
+    "downloadCvPdf": "Download CV (PDF)",
+    "requestCv": "Request CV",
+    "requestCvSubject": "CV request from your portfolio",
+    "cvUpdated": "Updated December 2026",
+    "switchLang": "ع",
+    "switchLangLabel": "Switch to Arabic",
+    "themeToLight": "Switch to light mode",
+    "themeToDark": "Switch to dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "top": "Top",
+    "backToTop": "Back to top",
+    "readCase": "Read case study",
+    "seeScope": "See planned scope",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "verify": "Verify credential",
+    "viewCertificate": "View certificate",
+    "close": "Close",
+    "openFull": "Open full size",
+    "filterLabel": "Filter projects",
+    "filters": {
+      "all": "All",
+      "network": "Network Security",
+      "pentest": "Penetration Testing",
+      "soc": "SOC"
+    },
+    "filterEmpty": "No projects in this category yet.",
+    "levels": {
+      "built": "Built & tested",
+      "labs_project": "Training labs + project",
+      "labs": "Training labs",
+      "cert": "Certification exam",
+      "learning": "Learning now"
+    },
+    "levelLegendTitle": "Evidence levels",
+    "levelLegend": {
+      "built": "used in a published project",
+      "labs": "guided exercises from a course or program",
+      "learning": "no claim of proficiency yet"
+    },
+    "status": {
+      "pass": "PASS",
+      "fail": "FAIL",
+      "inconclusive": "INCONCLUSIVE",
+      "notTested": "NOT TESTED",
+      "unsupported": "UNSUPPORTED",
+      "inDevelopment": "IN DEVELOPMENT",
+      "active": "ACTIVE DEVELOPMENT"
+    },
+    "statusLegendTitle": "Test status",
+    "statusLegend": {
+      "pass": "output captured, matches expected",
+      "fail": "output captured, does not match",
+      "inconclusive": "output doesn't prove it either way",
+      "notTested": "configured, behaviour not exercised",
+      "unsupported": "the simulator can't run the test"
+    },
+    "types": {
+      "employment": "Employment",
+      "training": "Training",
+      "academic": "Academic",
+      "activity": "Activity"
+    },
+    "breadcrumbProjects": "Projects",
+    "onThisPage": "On this page",
+    "allProjects": "All projects",
+    "next": "Next",
+    "previous": "Previous",
+    "labNotice": "Note",
+    "monogramLabel": "Photo coming soon",
+    "photoAlt": "Ahmed Nabil Toba",
+    "externalHint": "opens in a new tab",
+    "matrixAria": "NileForge v1.2 test results: 42 pass, 3 fail, 1 inconclusive, 8 not tested, 2 unsupported, out of 56 tests",
+    "matrixCaption": "NileForge v1.2 validation results by area",
+    "matrixCols": [
+      "Area",
+      "Tests",
+      "Pass",
+      "Fail",
+      "Inconclusive",
+      "Not tested",
+      "Unsupported",
+      "Distribution"
+    ],
+    "matrixTotal": "Total",
+    "matrixAreas": {
+      "A": "A. Switching and routing",
+      "B": "B. ACL policy",
+      "C": "C. NAT and Internet access",
+      "D": "D. Branch tunnels",
+      "E": "E. Monitoring",
+      "H": "H. Hardening"
+    },
+    "atAGlance": "At a glance"
+  },
+  "meta": {
+    "home": {
+      "title": "Ahmed Nabil Toba — Junior Network Security & SOC Analyst",
+      "description": "Cybersecurity graduate in Cairo focused on network security and SOC. Lab projects with documented tests, results and limitations."
+    },
+    "nileforge": {
+      "title": "NileForge Secure Enterprise Network — Ahmed Nabil Toba",
+      "description": "A four-site Cisco Packet Tracer network with HSRP, OSPF, ACL segmentation, an ASA DMZ and a 56-test validation matrix, limits included."
+    },
+    "autopentest": {
+      "title": "AutoPenTest Toolkit — Ahmed Nabil Toba",
+      "description": "A Python toolkit that automates Nmap, Gobuster and Nikto against a DVWA lab and builds an HTML/PDF report. Graduation project, AOU 2026."
+    },
+    "soc": {
+      "title": "SOC Detection & Investigation Lab — Ahmed Nabil Toba",
+      "description": "A Windows event log investigation lab, in development. Planned scope only; findings will be published once documented."
+    },
+    "notFound": {
+      "title": "Page not found — Ahmed Nabil Toba"
+    },
+    "ogDescription": "Network security labs, penetration testing training and documented evidence. Cairo, Egypt."
+  },
+  "home": {
+    "hero": {
+      "availability": "Open to network security, SOC L1 and junior VAPT roles · Cairo or remote",
+      "headline": [
+        "Securing networks.",
+        "Testing defenses.",
+        "Showing the evidence."
+      ],
+      "intro": "Cybersecurity graduate (B.Sc. Computer Science, Arab Open University, 2026) with hands-on penetration testing training. I build lab networks, test them, and publish what passed and what didn't.",
+      "ctaProjects": "Explore projects",
+      "ctaContact": "Contact me",
+      "evidenceTitle": "NileForge · validation matrix",
+      "evidenceLink": "See the full matrix",
+      "evidenceRest": "not tested or unsupported",
+      "name": "Ahmed Nabil Toba",
+      "role": "Junior Network Security & SOC Analyst · Cairo, Egypt",
+      "evidenceNote": "Every result is published, failures included."
+    },
+    "glanceLabel": "Credentials at a glance",
+    "glance": [
+      {
+        "label": "Professional certification",
+        "title": "CLLMSP · Red Team Leaders",
+        "detail": "Exam passed · June 2026"
+      },
+      {
+        "label": "Learning path",
+        "title": "TryHackMe SOC Level 1",
+        "detail": "Completed · December 2026"
+      },
+      {
+        "label": "Certificate of Attendance",
+        "title": "CEHv13 Course Series",
+        "detail": "EC-Council Academia · No. 794650"
+      },
+      {
+        "label": "Degree",
+        "title": "B.Sc. Computer Science (Cybersecurity)",
+        "detail": "Arab Open University · 2026"
+      }
+    ],
+    "about": {
+      "label": "01 · About",
+      "heading": "From support desk to security lab.",
+      "paras": [
+        "I graduated from Arab Open University in 2026 with a B.Sc. in Computer Science, majoring in cybersecurity. My first technical work was support: NTI's IT Technical Support program, then a short role at Arslan Tech installing and troubleshooting network equipment for small-business clients. That work showed me how networks are actually set up, how they break, and what a fix looks like on site.",
+        "I'm now focused on network security and security operations. My largest project, [NileForge](@nileforge), is a four-site enterprise network I designed in Cisco Packet Tracer and then audited against its own design: 56 tests, a 14-finding configuration review, and a written record of everything I couldn't prove.",
+        "Penetration testing is my second skill. I completed the WE INNOVATE offensive penetration testing boot camp and attended EC-Council's CEHv13 course series. For my graduation project I built [a Python toolkit](@autopentest) that automates the reconnaissance and reporting stages of a PTES-style test.",
+        "I learn in labs and I write things down. The [SOC lab](@soc) I'm building now will be published the same way: what I tested, what I found, and what is still open."
+      ],
+      "detail": [
+        "Arabic (native)",
+        "English (conversational)",
+        "Cairo, Egypt"
+      ]
+    },
+    "focus": [
+      {
+        "tone": "blue",
+        "tag": "Primary · Blue team",
+        "title": "Network Security",
+        "text": "VLAN segmentation, extended ACLs, Cisco ASA NAT and DMZ design, and Layer 2 hardening, each checked with traffic tests, not just configuration.",
+        "evidence": "[NileForge](@nileforge) · ITI Cyber Security track · Cisco Networking Academy"
+      },
+      {
+        "tone": "blue",
+        "tag": "Primary · Blue team",
+        "title": "Security Operations",
+        "text": "Log analysis, alert triage and incident response fundamentals, practised in guided labs with Splunk, the ELK Stack (Kibana) and Wazuh. My own investigation lab is in development.",
+        "evidence": "TryHackMe SOC Level 1 · [SOC Lab (in development)](@soc)"
+      },
+      {
+        "tone": "red",
+        "tag": "Complementary · Red team",
+        "title": "Penetration Testing",
+        "text": "Reconnaissance, enumeration and controlled exploitation in isolated labs, structured around PTES and NIST SP 800-115.",
+        "evidence": "[AutoPenTest Toolkit](@autopentest) · WE INNOVATE boot camp · CEHv13 course series"
+      }
+    ],
+    "evidenceLabelPrefix": "Evidence",
+    "projects": {
+      "label": "02 · Featured projects",
+      "heading": "Work you can inspect.",
+      "intro": "Each case study covers the design, how it was tested, the actual results and what's still open.",
+      "cards": {
+        "nileforge": {
+          "meta": "Network Security · Cisco Packet Tracer · 2026",
+          "title": "NileForge Secure Enterprise Network",
+          "text": "A headquarters and three branches: a redundant HSRP/OSPF core, 10 VLANs with ACL segmentation, a Cisco ASA perimeter with a DMZ, a GRE branch mesh, and switch hardening.",
+          "facts": [
+            "56 tests · 42 PASS · 3 FAIL",
+            "14 audit findings · GRE tunnels unencrypted (disclosed)"
+          ],
+          "alt": "Packet Tracer topology of the NileForge headquarters network"
+        },
+        "autopentest": {
+          "meta": "Penetration Testing · Graduation project · 2026",
+          "title": "AutoPenTest Toolkit",
+          "text": "A Python tool that runs Nmap, Gobuster and Nikto against a DVWA target in an isolated VMware lab, records controlled exploitation evidence, and builds an HTML/PDF report.",
+          "facts": [
+            "4 stages · 1 command · PTES and NIST SP 800-115",
+            "Non-destructive only · under active development"
+          ],
+          "alt": ""
+        },
+        "soc": {
+          "meta": "SOC · In development",
+          "title": "SOC Detection & Investigation Lab",
+          "text": "A lab for investigating Windows security events and triaging alerts. This page shows the planned scope only; no findings are claimed until the lab is documented.",
+          "facts": [],
+          "alt": ""
+        }
+      }
+    },
+    "evidence": {
+      "label": "03 · Skills → evidence",
+      "heading": "Every skill points to where it was used.",
+      "intro": "No percentages. Each skill is tagged with how I used it and where you can check.",
+      "caption": "Skills mapped to the evidence behind them",
+      "cols": [
+        "Area",
+        "Skills",
+        "Level",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "Routing & switching",
+          "VLANs, 802.1Q trunking, OSPF, HSRP, LACP, Rapid-PVST",
+          "built",
+          "[NileForge](@nileforge)"
+        ],
+        [
+          "Perimeter & segmentation",
+          "Cisco ASA dynamic PAT and static NAT, DMZ, extended named ACLs",
+          "built",
+          "[NileForge](@nileforge) (static NAT configured, not verified)"
+        ],
+        [
+          "Hardening & audit",
+          "SSH v2, port security, BPDU Guard, root guard, NTP, syslog, configuration audit",
+          "built",
+          "[NileForge audit](@nileforge#s11) (some controls configured, not exercised)"
+        ],
+        [
+          "Recon & automation",
+          "Python, Nmap, Gobuster, Nikto, JSON evidence, HTML/PDF reports",
+          "built",
+          "[AutoPenTest Toolkit](@autopentest)"
+        ],
+        [
+          "Web application testing",
+          "SQL injection, reflected XSS, command injection on DVWA",
+          "labs_project",
+          "[AutoPenTest](@autopentest#s9) (manual demos) · WE INNOVATE"
+        ],
+        [
+          "Exploitation & traffic",
+          "Burp Suite, Metasploit Framework, Metasploitable2, Wireshark, OWASP Top 10",
+          "labs",
+          "WE INNOVATE · CEHv13 course series"
+        ],
+        [
+          "SOC tooling",
+          "Splunk, ELK Stack (Kibana), Wazuh, MITRE ATT&CK, Cyber Kill Chain",
+          "labs",
+          "TryHackMe SOC Level 1"
+        ],
+        [
+          "Systems",
+          "Windows Server, Active Directory, Group Policy, Linux (Kali, Ubuntu Server), VMware Workstation",
+          "labs_project",
+          "NTI · [AutoPenTest lab](@autopentest#s4)"
+        ],
+        [
+          "LLM security",
+          "Prompt injection, OWASP Top 10 for LLM Applications",
+          "cert",
+          "CLLMSP"
+        ],
+        [
+          "Investigation",
+          "Windows Security event logs, alert triage, incident write-ups",
+          "learning",
+          "[SOC Lab (in development)](@soc)"
+        ]
+      ]
+    },
+    "experience": {
+      "label": "04 · Experience & training",
+      "heading": "Jobs and training, clearly labelled.",
+      "intro": "Each entry is tagged as employment, training or academic, so training never reads as a job.",
+      "items": [
+        {
+          "type": "employment",
+          "date": "Oct 2026 – Nov 2026",
+          "title": "IT Technical Support & Infrastructure Engineer",
+          "org": "Arslan Tech, Al Fayyum",
+          "bullets": [
+            "Installed and supported routers, switches, Wi-Fi access points and CCTV for small-business clients, applying basic security settings during initial setup.",
+            "Troubleshot connectivity and user issues on site, and documented recurring problems and their fixes."
+          ]
+        },
+        {
+          "type": "training",
+          "date": "27 Jul – 20 Aug 2026 · 120 hours",
+          "title": "Cyber Security",
+          "org": "Information Technology Institute (ITI)",
+          "bullets": [
+            "Network Fundamentals and Routing & Switching (48 h), Introduction to Cyber Security (18 h), Ethical Hacking (24 h), Huawei HCCDA – Tech Essentials on Huawei Cloud (30 h)."
+          ]
+        },
+        {
+          "type": "academic",
+          "date": "Graduated 2026",
+          "title": "B.Sc. Computer Science, Cybersecurity major",
+          "org": "Arab Open University, Egypt",
+          "bullets": [
+            "Relevant coursework: Applied Network Security, Ethical Hacking, Information Security, Web Technologies, Python Programming, Cisco Networking (CCNA).",
+            "Graduation project: [AutoPenTest Toolkit](@autopentest) (TM471)."
+          ]
+        },
+        {
+          "type": "training",
+          "date": "Dec 2025 – Feb 2026 · 90 technical + 30 soft-skills hours",
+          "title": "IT Technical Support",
+          "org": "National Telecommunication Institute (NTI), Digital Egypt Youth Program",
+          "bullets": [
+            "Windows Server labs: Active Directory users, groups, permissions and basic Group Policy.",
+            "Network, operating system and hardware troubleshooting; TCP/IP, subnetting, routing and switching."
+          ]
+        },
+        {
+          "type": "training",
+          "date": "Jul – Aug 2025",
+          "title": "Offensive: Penetration Testing",
+          "org": "WE INNOVATE Boot Camp One",
+          "note": "Brought by WE and EG-CERT, sponsored by NTRA, hosted by ITI, delivered by zeroSploit.",
+          "bullets": [
+            "Network reconnaissance and attack-surface mapping with Nmap, Netdiscover and Wireshark.",
+            "Web testing for SQL injection, XSS and authentication bypass with Burp Suite and manual techniques.",
+            "Exploitation of Metasploitable2 with the Metasploit Framework, and PTES-structured reports with risk-rated findings. All in isolated lab environments."
+          ]
+        },
+        {
+          "type": "employment",
+          "date": "2020 – 2022",
+          "title": "Sales Representative",
+          "org": "Al Safwa, Al Fayyum",
+          "bullets": [
+            "Customer communication and support in a target-driven sales role."
+          ]
+        },
+        {
+          "type": "activity",
+          "date": "Oct 2025 – 2026",
+          "title": "Technical Team Member",
+          "org": "Cyber Security Club, Arab Open University",
+          "bullets": [
+            "Helped run hands-on workshops on ethical hacking and network defence."
+          ]
+        },
+        {
+          "type": "activity",
+          "date": "Feb 2025 – Sep 2026",
+          "title": "Technical Team Member",
+          "org": "Huawei ICT Student Club, Arab Open University",
+          "bullets": [
+            "Supported networking and cloud training sessions."
+          ]
+        }
+      ]
+    },
+    "credentials": {
+      "label": "05 · Credentials",
+      "heading": "Certifications, courses and learning paths.",
+      "groups": [
+        {
+          "title": "Professional certification",
+          "items": [
+            {
+              "cert": "cllmsp",
+              "type": "Professional certification",
+              "title": "Certified LLM Security Professional (CLLMSP)",
+              "issuer": "Red Team Leaders",
+              "date": "Issued 27 Jun 2026",
+              "detail": "Completed all requirements and passed the exam.",
+              "alt": "CLLMSP certificate issued to Ahmed Nabil Toba by Red Team Leaders, 27 June 2026"
+            }
+          ]
+        },
+        {
+          "title": "Course certificates",
+          "items": [
+            {
+              "cert": "ceh",
+              "type": "Certificate of Attendance",
+              "title": "Certificate of Attendance — CEHv13 Course Series (EC-Council Academia)",
+              "issuer": "EC-Council Academia, through Arab Open University – Kuwait",
+              "date": "15 Jun 2026",
+              "detail": "Certificate no. 794650 · Volumes 1–4",
+              "note": "Course attendance, not the CEH certification. I have not yet taken the CEH exam.",
+              "verifyLabel": "Verify at EC-Council",
+              "alt": "EC-Council Academia Certificate of Attendance for the CEHv13 Complete Series, certificate number 794650"
+            },
+            {
+              "type": "Courses",
+              "title": "Cisco Networking Academy",
+              "issuer": "CCNA modules · Networking Basics · Python Essentials 1 & 2",
+              "date": "2025 – 2026"
+            }
+          ]
+        },
+        {
+          "title": "Learning paths and training programs",
+          "items": [
+            {
+              "cert": "thm",
+              "type": "Learning path (self-directed)",
+              "title": "SOC Level 1",
+              "issuer": "TryHackMe",
+              "date": "Completed 13 Dec 2026",
+              "detail": "65 h 29 min",
+              "alt": "TryHackMe certificate of completion for the SOC Level 1 learning path, 13 December 2026"
+            },
+            {
+              "cert": "weinnovate",
+              "type": "Training program",
+              "title": "Offensive: Penetration Testing",
+              "issuer": "WE INNOVATE Boot Camp One",
+              "date": "Jul – Aug 2025",
+              "detail": "Certificate of Completion",
+              "alt": "WE INNOVATE Boot Camp certificate of completion for Offensive: Penetration Testing, July to August 2025"
+            }
+          ]
+        }
+      ],
+      "footnote": "Also completed: ITI Cyber Security (120 h) and NTI IT Technical Support, listed under Experience & training. Academic: B.Sc. Computer Science (Cybersecurity), Arab Open University, 2026."
+    },
+    "contact": {
+      "label": "06 · Contact",
+      "heading": "Hiring for a network security, SOC or junior VAPT role?",
+      "text": "Email is the quickest way to reach me. I'm based in Cairo (UTC+2), open to on-site or remote work, and I reply in English or Arabic."
+    }
+  },
+  "footer": {
+    "line1": "© 2026 Ahmed Nabil Toba · Cairo, Egypt",
+    "line2": "All testing described on this site was done in isolated lab environments that I built or was authorised to use.",
+    "updated": "Last updated December 2026"
+  },
+  "notFound": {
+    "heading": "Page not found.",
+    "text": "The address may be mistyped, or the page has moved.",
+    "home": "Back to the home page",
+    "projects": "View projects"
+  },
+  "diagrams": {
+    "hqTitle": "Headquarters",
+    "branchTitle": "Branches",
+    "internet": "Internet (ISP1 / ISP2)",
+    "dmz": "DMZ",
+    "dc": "Data centre",
+    "secmon": "Security & monitoring",
+    "secmonNote": "reached via static routes on CORE-SW01",
+    "core": "Core",
+    "distribution": "Distribution",
+    "access": "Access · one switch per department",
+    "trunks": "802.1Q trunks, dual-homed",
+    "gre": "GRE tunnel (unencrypted)",
+    "noHq": "No path to the HQ LAN (out of scope in v1.2)",
+    "hqDiagramLabel": "Diagram of the NileForge headquarters network: ISP links into the HQ-FW-01 ASA with a DMZ, a redundant pair of core switches running HSRP and OSPF, a distribution pair, and ten department access switches, with the data centre attached to CORE-SW01.",
+    "branchDiagramLabel": "Diagram of the three NileForge branches, Alexandria, Cairo and Giza, connected to each other by unencrypted GRE tunnels, each with its own Internet access and no path to the HQ LAN.",
+    "aptLabel": "Workflow of the AutoPenTest Toolkit: the target IP is validated, Nmap runs, web enumeration runs only if HTTP is found, evidence is recorded, and a report is generated.",
+    "aptTarget": "Target IP",
+    "aptValidate": "Validate IPv4",
+    "aptStage1": "1 · Nmap recon",
+    "aptDecision": "HTTP found?",
+    "aptStage2": "2 · Gobuster + Nikto",
+    "aptStage3": "3 · Record evidence",
+    "aptStage3Note": "manual demos → evidence/",
+    "aptStage4": "4 · HTML / PDF report",
+    "aptYes": "yes",
+    "aptNo": "no, skip"
+  },
+  "cases": {
+    "nileforge": {
+      "header": "Network Security · Lab project · v1.2 · October 2026",
+      "title": "NileForge Secure Enterprise Network",
+      "summary": "A four-site enterprise network that I designed, configured, audited and validated in Cisco Packet Tracer. Every result is backed by captured output, and everything I couldn't prove is listed.",
+      "notice": "This is a Packet Tracer simulation built as a portfolio project. It was never deployed in a real organisation, and it is not presented as fully secure or fully operational.",
+      "facts": [
+        {
+          "k": "My role",
+          "v": "Sole designer and implementer"
+        },
+        {
+          "k": "Platform",
+          "v": "Cisco Packet Tracer"
+        },
+        {
+          "k": "Scope",
+          "v": "HQ + Alexandria, Cairo, Giza"
+        },
+        {
+          "k": "Repository",
+          "v": "[GitHub](repo)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "NileForge is a fictional Egyptian company with a headquarters and three branch offices. I built its network in three versions. v1.0 was the base build, v1.1 added monitoring and a first vulnerability assessment, and v1.2 was a read-only audit of all 14 HQ switches followed by fixes and a 56-test validation matrix."
+            },
+            {
+              "p": "The goal was not just to configure the features. It was to prove which controls actually work, and to say clearly which ones I couldn't prove."
+            }
+          ]
+        },
+        {
+          "title": "Problem",
+          "blocks": [
+            {
+              "p": "The headquarters needed department separation, a redundant gateway for users, a controlled path to the Internet, public-facing servers kept apart from the internal LAN, a central data centre, and one place to collect logs and keep time. The branches needed local Internet access and connectivity to each other."
+            }
+          ]
+        },
+        {
+          "title": "Objectives",
+          "blocks": [
+            {
+              "ol": [
+                "Build a three-tier campus (core, distribution, access) with a redundant first-hop gateway for every user VLAN.",
+                "Segment departments into VLANs and restrict the higher-risk HR and Guest VLANs at the gateway.",
+                "Put a firewall at the perimeter, with NAT for users and a DMZ for public servers.",
+                "Connect three branches to the Internet and to each other.",
+                "Add time synchronisation and central logging.",
+                "Harden the switching layer, then audit every HQ switch and record what remains open.",
+                "Prove each claim with captured output, and state clearly what could not be proven."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Architecture and topology",
+          "blocks": [
+            {
+              "diagram": "nileforge-hq"
+            },
+            {
+              "diagram": "nileforge-branches"
+            },
+            {
+              "table": {
+                "caption": "Network zones",
+                "head": [
+                  "Zone",
+                  "Devices",
+                  "Role"
+                ],
+                "rows": [
+                  [
+                    "Core",
+                    "CORE-SW01, CORE-SW02 (Catalyst 3650)",
+                    "VLAN SVIs, HSRP gateways, OSPF area 0, inbound ACLs"
+                  ],
+                  [
+                    "Distribution",
+                    "DIST-SW01, DIST-SW02 (Catalyst 3560)",
+                    "Layer 2 aggregation, LACP Po2, root guard toward the access layer"
+                  ],
+                  [
+                    "Access",
+                    "10 × Catalyst 2960, one per department",
+                    "Dual-homed to both distribution switches"
+                  ],
+                  [
+                    "Perimeter and DMZ",
+                    "HQ-FW-01 (Cisco ASA), ISP1, ISP2, DMZ servers",
+                    "PAT for the HQ LAN, static NAT for DMZ servers"
+                  ],
+                  [
+                    "Data centre",
+                    "DC-CORE-SW01 and 10 servers",
+                    "Routed to the core over OSPF"
+                  ],
+                  [
+                    "Security and monitoring",
+                    "SIEM01, NIDS01, MON01, SYSLOG01",
+                    "NTP source and syslog collection"
+                  ],
+                  [
+                    "Branches",
+                    "Router, ASA, Layer 3 switch and access switches per site",
+                    "Local LAN, PAT to the Internet, GRE tunnels between sites"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "**Addressing.** Ten user VLANs: IT (10), HR (20), Finance (30), Sales (40), Marketing (50), Management (60), Voice (70), Guest (80), Printers/IoT (90) and MGMT (99), each a /24 in 10.10.0.0/16. VLAN 999 holds unused ports, shut down. The DMZ, data centre and monitoring segments sit in 172.16.0.0/16, and each branch has its own /16 in 172.20–22.0.0."
+            },
+            {
+              "h": "Key design decisions"
+            },
+            {
+              "ul": [
+                "**Dual cores with HSRP and preempt.** CORE-SW01 is Active (priority 150) on all ten VLANs and CORE-SW02 is Standby, so the user gateway survives the loss of an SVI on CORE-SW01. This covers the first hop only: CORE-SW01 holds the only links to the data centre and the firewall.",
+                "**Policy at the gateway.** Inter-VLAN filtering is applied inbound on the SVIs closest to the source. The same ACLs sit on both cores so the policy follows the active gateway.",
+                "**HR and Guest as the restricted VLANs.** HR can reach IT, the data centre and the Internet. Guest can reach the Internet and one internal DNS host.",
+                "**Layer 2 protection at the edge.** PortFast and BPDU Guard on access ports, root guard on distribution downlinks, port security on five access switches, and unused ports parked in a dead VLAN.",
+                "**Trunks carry only what they need.** Each access trunk is pruned to its department VLAN.",
+                "**OSPF with `passive-interface default`,** so adjacencies form only on routed links.",
+                "**HQ and branches kept separate for v1.2.** This was a deliberate scope decision; connecting headquarters to the branches is planned for a later phase.",
+                "**Native VLAN 1 kept as an accepted risk.** Changing it safely needs a matched change on both ends of every trunk across 14 switches."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Technologies and tools",
+          "blocks": [
+            {
+              "tags": [
+                "Cisco Packet Tracer",
+                "Catalyst 3650 / 3560 / 2960",
+                "Cisco ASA (Auto NAT)",
+                "Cisco IOS routers",
+                "HSRP",
+                "OSPF",
+                "Rapid-PVST",
+                "LACP",
+                "802.1Q",
+                "Extended named ACLs",
+                "GRE",
+                "NTP",
+                "Syslog",
+                "SNMP (read-only)",
+                "SSH v2",
+                "Port security",
+                "BPDU Guard",
+                "Root guard"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "My contributions",
+          "blocks": [
+            {
+              "p": "This was a solo project."
+            },
+            {
+              "ul": [
+                "Designed the topology, addressing plan and VLAN scheme for four sites.",
+                "Configured every switch, router and firewall in the lab.",
+                "Ran a read-only audit of all 14 HQ switches and wrote the 14-finding vulnerability assessment.",
+                "Wrote the 56-test validation matrix, the known-issues log and the README.",
+                "Fixed the problems the audit found, re-tested them, and documented the ones I left open."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Implementation",
+          "blocks": [
+            {
+              "steps": [
+                {
+                  "k": "v1.0",
+                  "t": "Base build",
+                  "d": "Core, distribution and access layers, the ASA with DMZ, data centre, security segment, three branches, GRE tunnels, ACLs and NAT."
+                },
+                {
+                  "k": "v1.1",
+                  "t": "Monitoring and first hardening",
+                  "d": "NTP, syslog and SNMP; a first vulnerability assessment; unused-port parking, SSH-only management and encrypted secrets; the HR ACL tightened to block the DMZ and security segments."
+                },
+                {
+                  "k": "v1.2",
+                  "t": "Audit and validation",
+                  "d": "A read-only audit of all 14 HQ switches; fixes for a re-enabled parked port and inconsistent VTY lines; traffic tests with matching ACL counters; an HSRP failover test; five new findings; the 56-test matrix."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Screenshots and evidence",
+          "blocks": [
+            {
+              "p": "Captures from the lab. Window title bars and the Windows taskbar were cropped out before publishing. Select an image to open it full size."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "assets/img/nileforge/01-topology-hq",
+                  "caption": "HQ topology: data centre, security segment, perimeter, DMZ, core, distribution and access layers"
+                },
+                {
+                  "src": "assets/img/nileforge/02-topology-branches",
+                  "caption": "Alexandria, Cairo and Giza branch topologies"
+                },
+                {
+                  "src": "assets/img/nileforge/03-hsrp-ospf-cores",
+                  "caption": "`show standby brief` and `show ip ospf neighbor` on both cores"
+                },
+                {
+                  "src": "assets/img/nileforge/04-asa-nat-xlate",
+                  "caption": "`show nat` and `show xlate` on HQ-FW-01"
+                },
+                {
+                  "src": "assets/img/nileforge/05-pc-ping-internet",
+                  "caption": "An HQ PC reaching 8.8.8.8 through the ASA"
+                },
+                {
+                  "src": "assets/img/nileforge/06-acl-hr-tests",
+                  "caption": "Ping tests from an HR PC to allowed and blocked destinations"
+                },
+                {
+                  "src": "assets/img/nileforge/07-gre-alexandria",
+                  "caption": "Tunnel and LAN-to-LAN pings from the Alexandria router"
+                },
+                {
+                  "src": "assets/img/nileforge/08-gre-cairo-giza",
+                  "caption": "Cairo-to-Giza and Giza-to-Cairo tunnel pings"
+                },
+                {
+                  "src": "assets/img/nileforge/09-syslog01-events",
+                  "caption": "Syslog messages from both cores received on SYSLOG01"
+                }
+              ]
+            },
+            {
+              "h": "CLI excerpts"
+            },
+            {
+              "code": "CORE-SW01#show standby brief\nInterface   Grp  Pri P State    Active          Standby         Virtual IP\nVl10        10   150 P Active   local           10.10.10.3      10.10.10.1\nVl20        20   150 P Active   local           10.10.20.3      10.10.20.1\nVl99        99   150 P Active   local           10.10.99.3      10.10.99.1\n\nCORE-SW01#show ip ospf neighbor\nNeighbor ID     Pri   State           Dead Time   Address         Interface\n3.3.3.3           1   FULL/DR         00:00:36    10.10.254.2     GigabitEthernet1/0/5\n2.2.2.2           1   FULL/DR         00:00:36    10.10.253.2     GigabitEthernet1/0/6"
+            },
+            {
+              "code": "BR-RTR-Alex# ping 172.21.99.254 source 172.20.99.254   (Alexandria LAN → Cairo LAN over GRE)\nSending 5, 100-byte ICMP Echos to 172.21.99.254, timeout is 2 seconds:\nPacket sent with a source address of 172.20.99.254\n!!!!!\nSuccess rate is 100 percent (5/5), round-trip min/avg/max = 0/2/10 ms"
+            }
+          ]
+        },
+        {
+          "title": "Testing methodology",
+          "blocks": [
+            {
+              "callout": {
+                "tone": "blue",
+                "text": "**The rule:** a test is never marked PASS just because a configuration line exists. It needs operational output or traffic."
+              }
+            },
+            {
+              "p": "Each test records the command, the expected and actual result, its status, and its evidence source: the original build captures, or one of two audit batches run on 21 October 2026."
+            },
+            {
+              "p": "**How ACL enforcement was proven.** The running configuration applies `HR-IN` and `GUEST-IN` to the VLAN interfaces, but `show ip interface` reports \"Inbound access list is not set\" on both cores. Because the two views disagreed, I proved enforcement with traffic instead. From an HR PC I sent a known number of pings to allowed and blocked destinations, then read the ACL hit counters straight away. Every counter matched the pings sent."
+            },
+            {
+              "code": "CORE-SW01#show ip access-lists HR-IN\nExtended IP access list HR-IN\n    permit udp any eq bootpc any eq bootps (2 match(es))\n    permit ip 10.10.20.0 0.0.0.255 10.10.20.0 0.0.0.255\n    permit ip 10.10.20.0 0.0.0.255 10.10.10.0 0.0.0.255 (4 match(es))\n    permit ip 10.10.20.0 0.0.0.255 172.16.20.0 0.0.0.255 (4 match(es))\n    deny ip 10.10.20.0 0.0.0.255 10.10.0.0 0.0.255.255 (8 match(es))\n    deny ip 10.10.20.0 0.0.0.255 172.16.0.0 0.15.255.255 (4 match(es))\n    permit ip 10.10.20.0 0.0.0.255 any (886 match(es))"
+            },
+            {
+              "p": "The large count on the last line is mostly control-plane traffic, such as the peer core's HSRP hellos, not user traffic."
+            },
+            {
+              "p": "**How failover was tested.** With Vlan20 shut down on CORE-SW01, CORE-SW02 took over HSRP group 20. After `no shutdown`, CORE-SW01 pre-empted back to Active on all ten groups."
+            }
+          ]
+        },
+        {
+          "title": "Actual results",
+          "blocks": [
+            {
+              "p": "**56 tests in v1.2: 42 passed, 3 failed, 1 was inconclusive, 8 were not tested and 2 could not run in the simulator.**"
+            },
+            {
+              "matrix": true
+            },
+            {
+              "statusLegend": true
+            },
+            {
+              "p": "[Read every test, with its command and evidence, in VALIDATION_TESTS.md](repo:/blob/main/VALIDATION_TESTS.md)"
+            },
+            {
+              "h": "The three failures"
+            },
+            {
+              "ul": [
+                "**A9:** six of ten access switches still run PVST instead of Rapid-PVST (finding F5).",
+                "**D8:** IPsec over GRE failed and was rolled back (see Limitations).",
+                "**H4:** ACC-SW-SALES runs SSH 1.5, because its RSA key was generated below 1024 bits."
+              ]
+            },
+            {
+              "p": "**The inconclusive result, A3.** During the failover test, HR traffic to Finance was still blocked. But the \"unreachable\" reply came from CORE-SW01's routed link, and CORE-SW02's deny counters didn't move. So I can't claim the ACL was enforced on the standby core."
+            },
+            {
+              "p": "**Vulnerability assessment.** 14 configuration findings across the HQ switches, each rated Low or Medium with a remediation and a status. Medium findings include unencrypted GRE (F9), CORE-SW01 as the single upstream path (F10), HSRP without authentication (F11), and lab credentials reused across devices (F8). The full table is in the repository's `VA_REPORT.md`."
+            }
+          ]
+        },
+        {
+          "title": "Limitations and known issues",
+          "blocks": [
+            {
+              "cards": [
+                {
+                  "tone": "red",
+                  "tag": "Accepted risk",
+                  "title": "GRE tunnels are not encrypted",
+                  "text": "IPsec over GRE didn't establish reliably in the simulator: one peer reached QM_IDLE, the other stayed at MM_NO_STATE, and tunnel pings failed (0/5). I removed the crypto map, kept plain GRE, and recorded unencrypted inter-branch traffic as an accepted risk."
+                },
+                {
+                  "tone": "neutral",
+                  "tag": "Scope decision",
+                  "title": "No HQ-to-branch connectivity",
+                  "text": "There is no path between the HQ LAN and the branch LANs. This was a deliberate scope decision for v1.2; connecting headquarters to the branches is planned for a later phase."
+                },
+                {
+                  "tone": "neutral",
+                  "tag": "Simulator limit",
+                  "title": "ACL shown as \"not set\"",
+                  "text": "`show ip interface` doesn't show the applied SVI ACLs, so enforcement was proven with traffic and hit counters instead."
+                }
+              ]
+            },
+            {
+              "h": "Design limitations"
+            },
+            {
+              "ul": [
+                "**CORE-SW01 is the only upstream path.** A full CORE-SW01 failure would cut the HQ VLANs off from the data centre, the security segment and the Internet.",
+                "Only the two cores have a management IP, so the other switches are managed from the console.",
+                "No HSRP authentication and no `access-class` on the VTY lines. No hardening on the ASA or branch devices.",
+                "Native VLAN 1 on every trunk, and one shared local admin credential across the HQ switches."
+              ]
+            },
+            {
+              "h": "Configured but not verified"
+            },
+            {
+              "p": "Static NAT for the DMZ servers from outside; ACL enforcement while CORE-SW02 is Active; Guest DNS to the permitted host; syslog receipt on SIEM01; root guard, BPDU Guard and port-security violation behaviour; PAT at Cairo and Giza; Cairo LAN to Giza LAN."
+            },
+            {
+              "h": "Simulator limits"
+            },
+            {
+              "p": "ACL counters reset when the file is reopened; the ASA rejects `logging` and `snmp-server` commands; `crypto key generate rsa modulus 2048` isn't accepted."
+            },
+            {
+              "h": "Next steps"
+            },
+            {
+              "ul": [
+                "Give CORE-SW02 its own upstream links, so the core pair is redundant end to end.",
+                "Add HSRP authentication and a VTY access-class limited to the MGMT and IT subnets.",
+                "Finish Rapid-PVST, SSH v2 and port security on the remaining switches.",
+                "Prove ACL enforcement while CORE-SW02 is Active, and test static NAT from outside.",
+                "Retry IPsec over GRE, or rebuild the branch links in GNS3 or EVE-NG.",
+                "Connect headquarters to the branches in a later phase."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lessons learned",
+          "blocks": [
+            {
+              "ul": [
+                "**A configuration line is not evidence.** `show ip interface` and the running config disagreed about the ACLs. Only traffic and hit counters settled it, which is why the PASS rule exists.",
+                "**Redundancy has to be end to end.** HSRP protects the user gateway, but one core still holds every upstream link. The failover test passed and the design still has a single point of failure.",
+                "**Rolling back is a valid result.** IPsec over GRE was unstable, so I removed it and documented the risk rather than leaving a half-working tunnel.",
+                "**Audit your own work.** The v1.2 audit found problems I had introduced myself: a re-enabled parked port, inconsistent VTY lines, and SSH 1.5 caused by a small RSA key."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Repository",
+          "blocks": [
+            {
+              "repo": {
+                "files": [
+                  "[README.md](repo:/blob/main/README.md) — project overview",
+                  "[VALIDATION_TESTS.md](repo:/blob/main/VALIDATION_TESTS.md) — 56 tests with command, expected and actual result, status and evidence",
+                  "[KNOWN_ISSUES.md](repo:/blob/main/KNOWN_ISSUES.md) — simulator limits, unverified items, accepted risks",
+                  "[VA_REPORT.md](repo:/blob/main/VA_REPORT.md) — 14 configuration findings",
+                  "Screenshots"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Related skills",
+          "blocks": [
+            {
+              "tags": [
+                "VLANs and trunking",
+                "HSRP",
+                "OSPF",
+                "LACP",
+                "Rapid-PVST",
+                "Extended ACLs",
+                "Cisco ASA NAT",
+                "DMZ design",
+                "Port security",
+                "Configuration auditing",
+                "Test documentation"
+              ]
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        "56 validation tests, 42 passed; all 3 failures documented with their cause.",
+        "ACL enforcement and HSRP failover proven with traffic and hit counters, not configuration alone.",
+        "Open items stated up front: unencrypted GRE, a single upstream core, HQ and branches not yet linked."
+      ]
+    },
+    "autopentest": {
+      "header": "Penetration Testing · Graduation project (TM471-B, Arab Open University) · May 2026",
+      "title": "Automated Penetration Testing Toolkit and Virtual Lab Development",
+      "summary": "A Python toolkit that runs the repetitive stages of a PTES-style web test with one command: Nmap reconnaissance, Gobuster and Nikto enumeration, evidence collection, and an HTML/PDF report. It runs against DVWA in an isolated VMware lab that I built for it.",
+      "notice": "All testing happened inside a VMware host-only network against an intentionally vulnerable target. No external system was touched, and nothing destructive was run.",
+      "status": "This project is under active development. This page describes what is implemented now (the May 2026 version submitted for TM471). Planned work is listed separately as roadmap items and is not claimed as built.",
+      "facts": [
+        {
+          "k": "My role",
+          "v": "Sole developer (graduation project)"
+        },
+        {
+          "k": "Language",
+          "v": "Python 3"
+        },
+        {
+          "k": "Lab",
+          "v": "Kali Linux → Ubuntu Server + DVWA"
+        },
+        {
+          "k": "Repository",
+          "v": "[GitHub](repo)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Overview",
+          "blocks": [
+            {
+              "p": "The toolkit has one entry point, `pentest_toolkit.py`, and three modules. Given a target IP, it validates the input, creates output folders, runs four stages in order, and leaves raw scanner output, structured evidence and a finished report on disk."
+            }
+          ]
+        },
+        {
+          "title": "Problem",
+          "blocks": [
+            {
+              "p": "In a manual web test, the early stages are the same every time: scan the host, enumerate the web server, keep track of the outputs, and copy everything into a report. Doing that by hand is slow, and it's easy to lose or mislabel output. The project asked whether a small, readable tool could standardise those stages while keeping exploitation controlled and documented."
+            }
+          ]
+        },
+        {
+          "title": "Objectives",
+          "blocks": [
+            {
+              "ol": [
+                "Build an isolated lab with an attacker machine and a deliberately vulnerable web target.",
+                "Automate reconnaissance and web enumeration with standard open-source tools.",
+                "Record exploitation evidence in a structured, machine-readable format.",
+                "Generate a self-contained HTML report, plus a PDF, from all collected output.",
+                "Align the workflow with PTES and NIST SP 800-115, and keep every action non-destructive."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Architecture",
+          "blocks": [
+            {
+              "diagram": "autopentest-flow"
+            },
+            {
+              "table": {
+                "caption": "Components",
+                "head": [
+                  "Component",
+                  "What it does",
+                  "Writes"
+                ],
+                "rows": [
+                  [
+                    "`pentest_toolkit.py`",
+                    "Validates the IPv4 address (regex plus an octet range check), creates output folders, runs the four stages in order",
+                    "—"
+                  ],
+                  [
+                    "Stage 1, recon (in the orchestrator)",
+                    "`nmap -sV -T4 -p-`: a full TCP port scan with service and version detection",
+                    "`results/nmap.txt`"
+                  ],
+                  [
+                    "`modules/web_enum.py`",
+                    "Runs only if Nmap finds 80/tcp or 443/tcp. Calls Gobuster (dirb `common.txt` wordlist) and Nikto, each with a 300-second timeout",
+                    "`results/gobuster.txt`, `results/nikto.txt`"
+                  ],
+                  [
+                    "`modules/exploit_demo.py`",
+                    "Records the three controlled DVWA demonstrations as structured evidence. It does not launch attacks",
+                    "`evidence/exploitation_summary.json`, `evidence/exploitation_demo_report.txt`"
+                  ],
+                  [
+                    "`modules/report_gen.py`",
+                    "Reads all output files and builds a self-contained HTML report, then converts it to PDF with pdfkit and wkhtmltopdf",
+                    "`reports/` (HTML and PDF)"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "**How the modules communicate.** Through the file system. Each stage writes plain text or JSON to a known folder, and the report generator reads those files back. Each module can be run and checked on its own, and a missing file shows as \"Not Available\" in the report instead of crashing the run."
+            },
+            {
+              "p": "**The lab.** Two VMs on a VMware Workstation host-only network: Kali Linux as the attacker, and Ubuntu Server running Apache, PHP, MariaDB and DVWA (security level Low) as the target. I built the target from scratch: LAMP stack, DVWA database and user, PHP settings and an Apache virtual host."
+            }
+          ]
+        },
+        {
+          "title": "Technologies and tools",
+          "blocks": [
+            {
+              "tags": [
+                "Python 3 (subprocess, json, re, os)",
+                "Nmap",
+                "Gobuster",
+                "Nikto",
+                "pdfkit + wkhtmltopdf",
+                "DVWA",
+                "Kali Linux",
+                "Ubuntu Server",
+                "Apache, PHP, MariaDB",
+                "VMware Workstation",
+                "PTES",
+                "NIST SP 800-115"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "My contributions",
+          "blocks": [
+            {
+              "p": "This was an individual graduation project."
+            },
+            {
+              "ul": [
+                "Designed and built the virtual lab, including the full DVWA install on Ubuntu Server.",
+                "Wrote the orchestrator and all three modules.",
+                "Performed the SQL injection, XSS and command injection demonstrations in DVWA, and recorded them as evidence.",
+                "Wrote the project documentation: every command and code listing in execution order."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Implementation",
+          "blocks": [
+            {
+              "steps": [
+                {
+                  "k": "1",
+                  "t": "Target",
+                  "d": "Installed the LAMP stack and DVWA on Ubuntu Server, created the database, set DVWA to Low, and confirmed it was reachable from Kali."
+                },
+                {
+                  "k": "2",
+                  "t": "Attacker",
+                  "d": "Updated Kali, installed the tools and Python libraries, created the folder structure, and confirmed connectivity."
+                },
+                {
+                  "k": "3",
+                  "t": "Code",
+                  "d": "Wrote the orchestrator, then each module."
+                },
+                {
+                  "k": "4",
+                  "t": "Run",
+                  "d": "`python3 pentest_toolkit.py <target_ip>`, then checked every output file and opened the report."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Screenshots and evidence",
+          "blocks": [
+            {
+              "callout": {
+                "tone": "neutral",
+                "text": "Screenshots from the lab run (the toolkit in the terminal, scanner output, each DVWA demonstration, the JSON evidence file and the generated report) will be added here after they are sanitised."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Testing methodology",
+          "blocks": [
+            {
+              "p": "The workflow follows PTES phases, from intelligence gathering to vulnerability analysis, exploitation and reporting, within the scope NIST SP 800-115 describes for authorised technical testing."
+            },
+            {
+              "p": "**Reconnaissance and enumeration are automated.** Stage 2 runs only when Nmap reports a web service, so the tool doesn't waste time on hosts with nothing to enumerate."
+            },
+            {
+              "p": "**Exploitation was done by hand, and the tool records it.** I performed three demonstrations in DVWA at security level Low:"
+            },
+            {
+              "table": {
+                "caption": "Controlled DVWA demonstrations",
+                "head": [
+                  "Vulnerability",
+                  "Where",
+                  "Payload",
+                  "Observed result"
+                ],
+                "rows": [
+                  [
+                    "SQL injection",
+                    "SQLi page, User ID field",
+                    "`' OR '1'='1`",
+                    "All user records returned"
+                  ],
+                  [
+                    "Reflected XSS",
+                    "XSS (Reflected) page, Name field",
+                    "`<script>alert('XSS')</script>`",
+                    "JavaScript alert ran in the browser"
+                  ],
+                  [
+                    "Command injection",
+                    "Command Injection page, IP field",
+                    "`127.0.0.1; whoami` (plus `hostname`, `uname -a`)",
+                    "Server user, hostname and kernel returned"
+                  ]
+                ]
+              }
+            },
+            {
+              "p": "`exploit_demo.py` then writes these into `exploitation_summary.json`, with fields marking the actions as non-destructive and the lab as authorised."
+            },
+            {
+              "callout": {
+                "tone": "blue",
+                "text": "**Safety boundaries.** One target, inside a host-only network. Proof-of-execution commands were limited to `whoami`, `hostname` and `uname -a`: no data changed, no persistence, no damage."
+              }
+            }
+          ]
+        },
+        {
+          "title": "Actual results",
+          "blocks": [
+            {
+              "ul": [
+                "One command produced Nmap, Gobuster and Nikto output for the DVWA target, the JSON and text evidence files, and an HTML report with a PDF copy.",
+                "The report has four sections: reconnaissance (Nmap), web enumeration (Gobuster), web enumeration (Nikto), and controlled exploitation demonstrations.",
+                "All three DVWA vulnerabilities were demonstrated at security level Low."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Limitations and known issues",
+          "blocks": [
+            {
+              "ul": [
+                "**Exploitation is not automated.** The evidence file records demonstrations done by hand, and its contents are fixed in the code. It is a reporting step, not an exploitation engine.",
+                "**The report holds raw output and has no analysis.** There's no executive summary, severity rating, CVSS score or remediation section.",
+                "**One target, one profile.** A single IPv4 target, and web enumeration only over HTTP on the target IP.",
+                "**Tested only against DVWA at Low.** Results say nothing about hardened targets.",
+                "**External dependencies.** The tool needs Nmap, Gobuster, Nikto and wkhtmltopdf installed. Without pdfkit, only the HTML report is produced."
+              ]
+            },
+            {
+              "h": "Roadmap (planned, not built)"
+            },
+            {
+              "ul": [
+                "CVE and CVSS scoring for findings",
+                "Multi-target and subnet support",
+                "More vulnerable targets beyond DVWA",
+                "Better PDF report templates",
+                "JSON output from every module",
+                "Automated mapping of findings to remediation guidance"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Lessons learned",
+          "blocks": [
+            {
+              "ul": [
+                "**Automate the repetitive parts, keep judgement manual.** Scanning and reporting are good candidates for automation. Exploitation needs a person deciding what is safe and in scope.",
+                "**Files make good interfaces.** Passing output through files kept each module simple and testable, and made the evidence auditable.",
+                "**Fail soft.** Letting the report mark missing evidence as \"Not Available\" kept one failed tool from wasting a whole run."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Repository",
+          "blocks": [
+            {
+              "repo": {
+                "files": [
+                  "[README.md](repo:/blob/main/README.md) — overview, usage and safety notes",
+                  "[TM471_All_Commands_and_Code.docx](repo:/blob/main/TM471_All_Commands_and_Code.docx) — every command and code listing in execution order",
+                  "Source code and a sanitised sample report (being added)"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Related skills",
+          "blocks": [
+            {
+              "tags": [
+                "Python automation",
+                "Nmap",
+                "Gobuster",
+                "Nikto",
+                "DVWA",
+                "SQL injection",
+                "XSS",
+                "Command injection",
+                "Linux server setup",
+                "VMware lab design",
+                "PTES",
+                "NIST SP 800-115",
+                "Report generation"
+              ]
+            }
+          ]
+        }
+      ],
+      "highlights": [
+        "One command runs Nmap, then Gobuster and Nikto when a web service is found, then builds an HTML/PDF report.",
+        "An isolated VMware lab built from scratch: a Kali attacker and an Ubuntu Server target running DVWA.",
+        "SQL injection, XSS and command injection demonstrated by hand and recorded as JSON evidence; the tool does not automate exploitation."
+      ]
+    },
+    "soc": {
+      "header": "SOC · In development",
+      "title": "SOC Detection & Investigation Lab",
+      "summary": "A lab for investigating Windows security events and triaging alerts, built and documented step by step.",
+      "notice": "This lab is in development. Nothing on this page is a finished result. Findings, detections and screenshots will be published once each scenario is built, tested and documented.",
+      "facts": [
+        {
+          "k": "Status",
+          "v": "In development"
+        },
+        {
+          "k": "Focus",
+          "v": "Windows security events, alert triage"
+        },
+        {
+          "k": "Background",
+          "v": "TryHackMe SOC Level 1 (completed)"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Why I'm building it",
+          "blocks": [
+            {
+              "p": "My SOC experience so far comes from guided labs: TryHackMe's SOC Level 1 path, with Splunk, the ELK Stack and Wazuh. This lab is where I'll practise the same work on a setup I build and break myself, from log source to investigation write-up."
+            }
+          ]
+        },
+        {
+          "title": "Planned scope (subject to change)",
+          "blocks": [
+            {
+              "ul": [
+                "Windows Security event logging on a small lab domain",
+                "Authentication scenarios: failed logons, account lockouts, logons outside expected patterns",
+                "Suspicious process activity",
+                "Alert triage and correlation in a SIEM",
+                "One written investigation per scenario, plus a short response playbook"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How it will be published",
+          "blocks": [
+            {
+              "p": "Each scenario gets the same structure as the other case studies: what was simulated, which events it produced, the detection logic, the triage steps, what worked, and what didn't. A scenario appears on this page only after it has been run and documented."
+            },
+            {
+              "callout": {
+                "tone": "neutral",
+                "text": "Progress updates will be posted here as each part of the lab is completed."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
