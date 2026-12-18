@@ -101,7 +101,7 @@ const CSP = `default-src 'self'; script-src 'self' '${THEME_HASH}'; style-src 's
 
 // ---------- shared page parts ----------
 function cvLink(ctx, label, cls) {
-  if (cvExists) return `<a class="${cls}" href="${ctx.asset(site.cvFile)}" download>${icon.down}<span>${esc(label)}</span></a>`;
+  if (cvExists) return `<a class="${cls}" href="${ctx.asset(site.cvFile)}" target="_blank" rel="noopener" type="application/pdf">${icon.down}<span>${esc(label)}</span></a>`;
   // No CV file yet: send people to the contact section (a mailto: link does nothing on machines without a mail app).
   return `<a class="${cls}" href="${ctx.to(ctx.lang, 'home', '#contact')}">${icon.mail}<span>${esc(ctx.L.ui.requestCv)}</span></a>`;
 }
