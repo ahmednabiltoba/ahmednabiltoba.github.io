@@ -30,7 +30,7 @@
       "tone": "blue",
       "status": "documented",
       "repo": "https://github.com/ahmednabiltoba/Nileforge-enterprise-network.",
-      "image": "assets/img/nileforge/01-topology-hq"
+      "image": "assets/img/nileforge/00-cover"
     },
     {
       "slug": "autopentest",
@@ -38,7 +38,7 @@
       "tone": "red",
       "status": "active",
       "repo": "https://github.com/ahmednabiltoba/AutoPenTest-Toolkit",
-      "image": "assets/img/autopentest/03-nmap-recon"
+      "image": "assets/img/autopentest/00-cover"
     },
     {
       "slug": "soc",
@@ -46,7 +46,7 @@
       "tone": "blue",
       "status": "in-development",
       "repo": null,
-      "image": null
+      "image": "assets/img/soc/00-cover"
     }
   ],
   "nileforgeMatrix": {

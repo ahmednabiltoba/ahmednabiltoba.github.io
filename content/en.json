@@ -15,8 +15,8 @@
       "contact": "Contact"
     },
     "navLabel": "Main",
-    "downloadCv": "Download CV",
-    "downloadCvPdf": "Download CV (PDF)",
+    "downloadCv": "View CV",
+    "downloadCvPdf": "View CV (PDF)",
     "requestCv": "Request CV",
     "cvUpdated": "Updated December 2026",
     "switchLang": "ع",
@@ -28,7 +28,7 @@
     "top": "Top",
     "backToTop": "Back to top",
     "readCase": "Read case study",
-    "seeScope": "See planned scope",
+    "seeScope": "See progress",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "email": "Email",
@@ -132,7 +132,7 @@
     },
     "soc": {
       "title": "SOC Detection & Investigation Lab — Ahmed Nabil Toba",
-      "description": "A Windows event log investigation lab, in development. Planned scope only; findings will be published once documented."
+      "description": "A home SOC lab on VMware, in development: gateway and network segments built and tested, Wazuh and Active Directory next. No detections claimed yet."
     },
     "notFound": {
       "title": "Page not found — Ahmed Nabil Toba"
@@ -232,7 +232,7 @@
             "56 tests · 42 PASS · 3 FAIL",
             "14 audit findings · GRE tunnels unencrypted (disclosed)"
           ],
-          "alt": "Packet Tracer topology of the NileForge headquarters network"
+          "alt": "NileForge cover: the HQ topology in Packet Tracer and HSRP and OSPF output from both core switches"
         },
         "autopentest": {
           "meta": "Penetration Testing · Graduation project · 2026",
@@ -242,14 +242,14 @@
             "4 stages · 1 command · PTES and NIST SP 800-115",
             "Non-destructive only · under active development"
           ],
-          "alt": "Nmap service and OS detection output from the AutoPenTest lab"
+          "alt": "AutoPenTest cover: Nmap output from the lab and a SQL injection test in DVWA"
         },
         "soc": {
           "meta": "SOC · In development",
           "title": "SOC Detection & Investigation Lab",
-          "text": "A lab for investigating Windows security events and triaging alerts. This page shows the planned scope only; no findings are claimed until the lab is documented.",
+          "text": "A home SOC lab on VMware. The gateway and its three isolated network segments are built and tested; the Wazuh server and a small Active Directory domain come next. No detections are claimed yet.",
           "facts": [],
-          "alt": ""
+          "alt": "SOC lab cover: validation output and the nftables firewall on the GW01 gateway"
         }
       },
       "inProgress": {
@@ -1392,20 +1392,24 @@
     "soc": {
       "header": "SOC · In development",
       "title": "SOC Detection & Investigation Lab",
-      "summary": "A lab for investigating Windows security events and triaging alerts, built and documented step by step.",
-      "notice": "This lab is in development. Nothing on this page is a finished result. Findings, detections and screenshots will be published once each scenario is built, tested and documented.",
+      "summary": "A home SOC lab on VMware Workstation: isolated network segments behind a firewall gateway, Wazuh as the SIEM, a small Active Directory domain, a Linux web server, Suricata and an attacker machine. I'm building it in stages and documenting each stage before moving on.",
+      "notice": "In development. The gateway and its three network segments are built and tested. The Wazuh server VM is set up; Wazuh itself, the domain, the web server and the sensors are next. No detections or investigations are published yet.",
       "facts": [
         {
           "k": "Status",
           "v": "In development"
         },
         {
-          "k": "Focus",
-          "v": "Windows security events, alert triage"
+          "k": "Built so far",
+          "v": "GW01 gateway, 3 isolated segments (Nov 2026)"
         },
         {
-          "k": "Background",
-          "v": "TryHackMe SOC Level 1 (completed)"
+          "k": "Platform",
+          "v": "VMware Workstation, 16 GB host"
+        },
+        {
+          "k": "SIEM",
+          "v": "Wazuh (planned, all-in-one)"
         }
       ],
       "sections": [
@@ -1418,15 +1422,145 @@
           ]
         },
         {
-          "title": "Planned scope (subject to change)",
+          "title": "Planned architecture",
+          "blocks": [
+            {
+              "p": "Three isolated segments, one gateway between them, and a host-only network so I can reach the dashboards from my laptop. Because the host has 16 GB of RAM, only the VMs a scenario needs run at the same time."
+            },
+            {
+              "table": {
+                "caption": "Network segments",
+                "head": [
+                  "Segment",
+                  "Subnet",
+                  "Role"
+                ],
+                "rows": [
+                  [
+                    "LAB-CORP",
+                    "10.10.10.0/24",
+                    "Domain, endpoints, SOC tools"
+                  ],
+                  [
+                    "LAB-DMZ",
+                    "10.10.20.0/24",
+                    "Internet-facing web server"
+                  ],
+                  [
+                    "LAB-ATTACK",
+                    "10.10.99.0/24",
+                    "Attacker machine (stands in for the internet)"
+                  ]
+                ]
+              }
+            },
+            {
+              "table": {
+                "caption": "Virtual machines and their status",
+                "head": [
+                  "VM",
+                  "Role",
+                  "Status"
+                ],
+                "rows": [
+                  [
+                    "GW01",
+                    "Router, NAT, nftables firewall; Suricata sensor later",
+                    "Built and tested"
+                  ],
+                  [
+                    "WAZUH01",
+                    "Wazuh manager, indexer and dashboard",
+                    "VM created, Wazuh not yet installed"
+                  ],
+                  [
+                    "DC01",
+                    "Windows Server domain controller and DNS (`lab.local`)",
+                    "Planned"
+                  ],
+                  [
+                    "WIN11-01",
+                    "Domain-joined Windows 11 endpoint with Sysmon",
+                    "Planned"
+                  ],
+                  [
+                    "WEB01",
+                    "Ubuntu web server with DVWA and auditd",
+                    "Planned"
+                  ],
+                  [
+                    "KALI01",
+                    "Attacker, plus Atomic Red Team tests",
+                    "Planned"
+                  ],
+                  [
+                    "SCAN01, ANALYTICS01",
+                    "Vulnerability scanning; Splunk or Elastic with sample datasets",
+                    "Planned"
+                  ]
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "title": "Built so far",
           "blocks": [
             {
               "ul": [
-                "Windows Security event logging on a small lab domain",
-                "Authentication scenarios: failed logons, account lockouts, logons outside expected patterns",
-                "Suspicious process activity",
-                "Alert triage and correlation in a SIEM",
-                "One written investigation per scenario, plus a short response playbook"
+                "**Segments:** LAB-CORP, LAB-DMZ and LAB-ATTACK created as VMware LAN segments, with no direct route to my home network.",
+                "**GW01 (Ubuntu Server 24.04):** one interface per segment plus a NAT uplink, IP forwarding on.",
+                "**Firewall:** nftables rules that drop by default, allow only what each segment needs, and log dropped packets with a rate limit.",
+                "**`labctl`:** a script that turns internet egress and ATTACK → CORP access on or off, writing each change to the system journal. Both are off by default.",
+                "**NTP:** chrony on GW01 serves time to all three segments, so log timestamps line up.",
+                "**Validation (10 Nov 2026):** checked interfaces, routes, forwarding, the firewall, both toggles, NTP and the audit trail in one run.",
+                "**WAZUH01:** VM created with 2 vCPU, 4 GB RAM and a 60 GB disk, on LAB-CORP plus a host-only adapter for the dashboard."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Screenshots",
+          "blocks": [
+            {
+              "p": "From my own lab, November 2026. All addresses belong to the isolated lab networks."
+            },
+            {
+              "gallery": [
+                {
+                  "src": "assets/img/soc/01-vmware-lan-segments",
+                  "caption": "The three VMware LAN segments: LAB-CORP, LAB-DMZ and LAB-ATTACK"
+                },
+                {
+                  "src": "assets/img/soc/02-gw01-nftables",
+                  "caption": "nftables on GW01: the input chain drops by default, allows only what each segment needs, and logs dropped packets"
+                },
+                {
+                  "src": "assets/img/soc/03-gw01-labctl",
+                  "caption": "`labctl`, a small script on GW01 that opens and closes internet egress and ATTACK → CORP access, and logs each change"
+                },
+                {
+                  "src": "assets/img/soc/04-gw01-validation",
+                  "caption": "Validation run on GW01, 10 Nov 2026: interfaces, routes, IP forwarding, firewall, toggles, NTP and the `labctl` audit trail"
+                },
+                {
+                  "src": "assets/img/soc/05-wazuh01-vm",
+                  "caption": "The WAZUH01 virtual machine: 2 vCPU, 4 GB RAM, 60 GB disk, one adapter on LAB-CORP and one host-only adapter for the dashboard"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Next steps",
+          "blocks": [
+            {
+              "ol": [
+                "Install Wazuh on WAZUH01 and confirm the dashboard and an agent work.",
+                "Build DC01 and WIN11-01, then add Sysmon, an audit policy and Wazuh agents.",
+                "Build WEB01 with DVWA and auditd, and run Suricata on GW01.",
+                "Add KALI01 and check that one action from Kali shows up in Wazuh, Suricata and WEB01's logs.",
+                "Run the first scenarios (SSH brute force, failed logons) and publish one write-up per scenario."
               ]
             }
           ]
