@@ -510,10 +510,13 @@
               "alt": "Mahara-Tech certificate of completion for the Red Hat System Administration I course, May 2025"
             },
             {
-              "type": "Courses",
+              "cert": "cisco",
+              "type": "Course completions",
               "title": "Cisco Networking Academy",
-              "issuer": "CCNA modules · Networking Basics · Python Essentials 1 & 2",
-              "date": "2025 – 2026"
+              "issuer": "6 courses",
+              "date": "2024 – 2026",
+              "detail": "CCNA: Introduction to Networks · Switching, Routing and Wireless Essentials · Enterprise Networking, Security and Automation · Networking Basics · Python Essentials 1 & 2",
+              "alt": "Summary of six Cisco Networking Academy courses: three CCNA modules, Networking Basics, and Python Essentials 1 and 2"
             }
           ]
         },

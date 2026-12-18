@@ -150,6 +150,9 @@
     },
     "itiLetter": {
       "image": "assets/img/certs/iti-cyber-security-attendance"
+    },
+    "cisco": {
+      "image": "assets/img/certs/cisco-netacad"
     }
   }
 }

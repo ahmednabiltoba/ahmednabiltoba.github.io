@@ -510,10 +510,13 @@
               "alt": "شهادة إتمام دورة Red Hat System Administration I من Mahara-Tech، مايو 2025"
             },
             {
-              "type": "دورات",
+              "cert": "cisco",
+              "type": "إتمام دورات",
               "title": "Cisco Networking Academy",
-              "issuer": "وحدات CCNA · Networking Basics · Python Essentials 1 & 2",
-              "date": "2025 – 2026"
+              "issuer": "6 دورات",
+              "date": "2024 – 2026",
+              "detail": "CCNA: Introduction to Networks · Switching, Routing and Wireless Essentials · Enterprise Networking, Security and Automation · Networking Basics · Python Essentials 1 & 2",
+              "alt": "ملخص ست دورات من Cisco Networking Academy: ثلاث وحدات CCNA، وNetworking Basics، وPython Essentials 1 و2"
             }
           ]
         },
