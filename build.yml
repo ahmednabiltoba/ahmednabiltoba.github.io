@@ -1,0 +1,57 @@
+# Rebuilds the site (docs/) whenever content, assets or the build script change on main.
+# You only edit content/*.json or upload files to src/; this workflow does the rest.
+name: Build site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "src/**"
+      - "build.mjs"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check JSON files
+        run: |
+          for f in content/*.json; do
+            node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" || { echo "::error file=$f::Invalid JSON in $f (check quotes and commas near the line you edited)"; exit 1; }
+          done
+
+      - name: Build
+        run: node build.mjs
+
+      - name: Commit the rebuilt site
+        run: |
+          if [ -z "$(git status --porcelain docs)" ]; then
+            echo "docs/ is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Rebuild site"
+          git push
+
+      - name: Ask GitHub Pages to publish
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
